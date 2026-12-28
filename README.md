@@ -19,7 +19,7 @@ Each challenge takes one problem that shows up when you ship LLM features (hallu
 | 07 | [Rate limiting](challenges/07-rate-limiting/) | Planned | Token-bucket vs. sliding-window limits for LLM APIs |
 | 08 | [Cost optimization](challenges/08-cost-optimization/) | Planned | Model routing, prompt compression and caching vs. quality |
 | 09 | [Streaming](challenges/09-streaming/) | Planned | SSE streaming with FastAPI, backpressure and cancellation |
-| 10 | [Multi-agent orchestration](challenges/10-multi-agent/) | Planned | When do multiple agents beat one? |
+| 10 | [Multi-agent orchestration](challenges/10-multi-agent/) | ✅ Ready | When do multiple agents beat one? |
 | 11 | [Fault tolerance](challenges/11-fault-tolerance/) | Planned | Retries, timeouts, circuit breakers and provider fallback |
 | 12 | [Observability](challenges/12-observability/) | Planned | Tracing, token accounting and quality monitoring |
 
@@ -35,6 +35,7 @@ pip install -e ".[dev]"
 
 pytest                                   # all tests, fully offline
 make bench-01                            # re-run the Challenge 01 mock benchmark
+make bench-10                            # re-run the Challenge 10 mock benchmark
 ```
 
 Live run (optional, costs money):

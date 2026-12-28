@@ -1,4 +1,4 @@
-.PHONY: install test lint bench-01 dataset-01 api-01 docker-01
+.PHONY: install test lint bench-01 dataset-01 api-01 docker-01 dataset-10 bench-10
 
 install:
 	pip install -e ".[dev]"
@@ -21,3 +21,9 @@ api-01:
 docker-01:
 	docker build -f challenges/01-hallucination-detection/Dockerfile -t llm-lab-01 .
 	docker run --rm llm-lab-01
+
+dataset-10:
+	python challenges/10-multi-agent/experiments/build_dataset.py
+
+bench-10:
+	python challenges/10-multi-agent/experiments/run_benchmark.py

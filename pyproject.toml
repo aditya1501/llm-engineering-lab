@@ -19,13 +19,14 @@ live = ["openai>=1.40", "anthropic>=0.40"]
 [tool.setuptools.package-dir]
 llm_lab = "shared/llm_lab"
 halludetect = "challenges/01-hallucination-detection/implementation/halludetect"
+multiagent = "challenges/10-multi-agent/implementation/multiagent"
 
 [tool.setuptools]
-packages = ["llm_lab", "llm_lab.providers", "halludetect", "halludetect.detectors"]
+packages = ["llm_lab", "llm_lab.providers", "halludetect", "halludetect.detectors", "multiagent"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests", "challenges"]
-pythonpath = ["shared", "challenges/01-hallucination-detection/implementation"]
+pythonpath = ["shared", "challenges/01-hallucination-detection/implementation", "challenges/10-multi-agent/implementation"]
 addopts = "-q"
 
 [tool.ruff]
@@ -37,4 +38,4 @@ select = ["E", "F", "I", "B", "UP"]
 ignore = ["E501", "B905"]  # long strings in the hand-written dataset; formatting is not the point here
 
 [tool.ruff.lint.isort]
-known-first-party = ["llm_lab", "halludetect"]
+known-first-party = ["llm_lab", "halludetect", "multiagent"]
