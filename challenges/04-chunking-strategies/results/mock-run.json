@@ -1,0 +1,161 @@
+{
+ "run": {
+  "embedder": "hashing",
+  "mode": "mock",
+  "commit": "18f49d5",
+  "python": "3.12.3",
+  "timestamp": "2027-01-01T18:50:02+00:00"
+ },
+ "results": [
+  {
+   "Chunk size": 200,
+   "Strategy": "fixed",
+   "Answerable": "11/28",
+   "One fact": "8/9",
+   "Two sentences": "1/7",
+   "Needs its heading": "2/12",
+   "Chunks": 24,
+   "Index size vs source": "100%"
+  },
+  {
+   "Chunk size": 200,
+   "Strategy": "fixed_overlap",
+   "Answerable": "20/28",
+   "One fact": "9/9",
+   "Two sentences": "6/7",
+   "Needs its heading": "5/12",
+   "Chunks": 29,
+   "Index size vs source": "129%"
+  },
+  {
+   "Chunk size": 200,
+   "Strategy": "recursive",
+   "Answerable": "22/28",
+   "One fact": "9/9",
+   "Two sentences": "4/7",
+   "Needs its heading": "9/12",
+   "Chunks": 31,
+   "Index size vs source": "99%"
+  },
+  {
+   "Chunk size": 200,
+   "Strategy": "semantic",
+   "Answerable": "12/28",
+   "One fact": "9/9",
+   "Two sentences": "2/7",
+   "Needs its heading": "1/12",
+   "Chunks": 39,
+   "Index size vs source": "98%"
+  },
+  {
+   "Chunk size": 200,
+   "Strategy": "recursive_headings",
+   "Answerable": "24/28",
+   "One fact": "9/9",
+   "Two sentences": "3/7",
+   "Needs its heading": "12/12",
+   "Chunks": 35,
+   "Index size vs source": "114%"
+  },
+  {
+   "Chunk size": 400,
+   "Strategy": "fixed",
+   "Answerable": "19/28",
+   "One fact": "9/9",
+   "Two sentences": "4/7",
+   "Needs its heading": "6/12",
+   "Chunks": 12,
+   "Index size vs source": "100%"
+  },
+  {
+   "Chunk size": 400,
+   "Strategy": "fixed_overlap",
+   "Answerable": "28/28",
+   "One fact": "9/9",
+   "Two sentences": "7/7",
+   "Needs its heading": "12/12",
+   "Chunks": 16,
+   "Index size vs source": "127%"
+  },
+  {
+   "Chunk size": 400,
+   "Strategy": "recursive",
+   "Answerable": "27/28",
+   "One fact": "9/9",
+   "Two sentences": "7/7",
+   "Needs its heading": "11/12",
+   "Chunks": 15,
+   "Index size vs source": "99%"
+  },
+  {
+   "Chunk size": 400,
+   "Strategy": "semantic",
+   "Answerable": "16/28",
+   "One fact": "9/9",
+   "Two sentences": "6/7",
+   "Needs its heading": "1/12",
+   "Chunks": 30,
+   "Index size vs source": "99%"
+  },
+  {
+   "Chunk size": 400,
+   "Strategy": "recursive_headings",
+   "Answerable": "28/28",
+   "One fact": "9/9",
+   "Two sentences": "7/7",
+   "Needs its heading": "12/12",
+   "Chunks": 21,
+   "Index size vs source": "104%"
+  },
+  {
+   "Chunk size": 800,
+   "Strategy": "fixed",
+   "Answerable": "24/28",
+   "One fact": "9/9",
+   "Two sentences": "4/7",
+   "Needs its heading": "11/12",
+   "Chunks": 8,
+   "Index size vs source": "100%"
+  },
+  {
+   "Chunk size": 800,
+   "Strategy": "fixed_overlap",
+   "Answerable": "28/28",
+   "One fact": "9/9",
+   "Two sentences": "7/7",
+   "Needs its heading": "12/12",
+   "Chunks": 8,
+   "Index size vs source": "118%"
+  },
+  {
+   "Chunk size": 800,
+   "Strategy": "recursive",
+   "Answerable": "27/28",
+   "One fact": "9/9",
+   "Two sentences": "7/7",
+   "Needs its heading": "11/12",
+   "Chunks": 8,
+   "Index size vs source": "100%"
+  },
+  {
+   "Chunk size": 800,
+   "Strategy": "semantic",
+   "Answerable": "16/28",
+   "One fact": "9/9",
+   "Two sentences": "6/7",
+   "Needs its heading": "1/12",
+   "Chunks": 28,
+   "Index size vs source": "99%"
+  },
+  {
+   "Chunk size": 800,
+   "Strategy": "recursive_headings",
+   "Answerable": "28/28",
+   "One fact": "9/9",
+   "Two sentences": "7/7",
+   "Needs its heading": "12/12",
+   "Chunks": 21,
+   "Index size vs source": "104%"
+  }
+ ]
+}

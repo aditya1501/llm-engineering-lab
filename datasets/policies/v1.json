@@ -1,0 +1,254 @@
+{
+ "version": "v1",
+ "documents": {
+  "offices": "# Office guide\n\nThis guide covers the three offices of Sahyadri Labs. Ask the admin team if something here is out of date.\n\n## Pune office\n\nThe Pune office is open from 8 am to 8 pm on weekdays. Parking costs Rs 30 a day and is paid at the gate. Lunch is served from 12.30 pm to 2 pm on the fourth floor. Visitors need a pass, which the host requests one day in advance.\n\n## Kochi office\n\nThe Kochi office is open from 9 am to 7 pm on weekdays. Parking costs Rs 50 a day and is paid by UPI. Lunch is served from 1 pm to 2.30 pm in the courtyard. Visitors sign in at the front desk, and no advance request is needed.\n\n## Jaipur office\n\nThe Jaipur office is open from 10 am to 6 pm on weekdays. Parking is free for employees and costs Rs 20 a day for guests. Lunch is not served, but the canteen next door gives a 15% discount with an ID card. Visitors need approval from the office manager.\n\n## Lost ID cards\n\nReport a lost ID card to security on the same day. A replacement costs Rs 250 and is ready in two working days. Until then, use a day pass from the front desk.",
+  "leave": "# Leave policy\n\nEvery employee gets paid leave from the first day of work. The leave year runs from April to March.\n\n## Casual leave\n\nEmployees receive 8 days of casual leave a year. It cannot be carried forward. Apply at least one day before, except in an emergency. In an emergency, tell your manager by phone before 10 am and apply in the portal when you return.\n\n## Sick leave\n\nEmployees receive 10 days of sick leave a year. Up to 5 unused days can be carried forward. A medical certificate is needed for absences longer than 2 days. Send the certificate to HR within a week of returning, or the days are counted as unpaid leave.\n\n## Earned leave\n\nEmployees receive 15 days of earned leave a year. Up to 30 unused days can be carried forward. Apply at least two weeks before. Days above the carry-forward limit are paid out with the April salary.\n\n## Parental leave\n\nMothers receive 26 weeks of paid leave. Fathers receive 4 weeks of paid leave, which can be split into two parts within the first year. Adoptive parents receive 12 weeks. Tell HR about the expected date at least eight weeks before, so that a replacement can be arranged.",
+  "expenses": "# Travel and expenses\n\nBook travel through the portal. Bookings made elsewhere are refunded only with a manager's approval in writing.\n\n## Domestic travel\n\nThe hotel limit is Rs 4,500 a night in metro cities and Rs 3,000 elsewhere. The meal allowance is Rs 1,200 a day. Economy class is used for all flights. Trains may be booked in AC 2-tier.\n\n## International travel\n\nThe hotel limit is USD 140 a night. The meal allowance is USD 50 a day. Economy class is used for flights under 8 hours, and premium economy is allowed for longer ones. Travel insurance is bought by the company and covers medical care up to USD 100,000.\n\n## Claims\n\nSubmit claims within 30 days of the trip. Receipts are needed for anything above Rs 500. Claims are paid with the next salary if they arrive before the 20th. A claim sent after 30 days needs the finance head's approval, and a claim sent after 90 days is not paid.\n\n## Client meals\n\nClient meals are limited to Rs 2,000 a person. Write the names of everyone who attended on the claim. Alcohol is never refunded, even when the client ordered it.",
+  "oncall": "# On-call handbook\n\nOne engineer is on call for each service at all times. A shift lasts one week and starts on Monday at 11 am.\n\n## Severity 1\n\nA severity 1 incident means customers cannot pay. Acknowledge the page within 5 minutes. Post an update every 30 minutes in the incident channel. The review is due within 3 working days.\n\n## Severity 2\n\nA severity 2 incident means a feature is broken but payments work. Acknowledge the page within 15 minutes. Post an update every 2 hours in the incident channel. The review is due within 10 working days.\n\n## Severity 3\n\nA severity 3 incident means a minor fault with a workaround. Acknowledge the page by the next working day. No updates are needed. No review is needed.\n\n## Rollbacks\n\nRoll back first and investigate later. Any on-call engineer may roll back without approval. Database migrations are the exception: call the database team before you undo one, because a rollback can delete new data.\n\n## Pay\n\nOn-call engineers receive Rs 6,000 a week. Work on a page between 11 pm and 6 am earns half a day off, which must be taken within 30 days."
+ },
+ "questions": [
+  {
+   "type": "fact",
+   "document": "offices",
+   "text": "How much does a replacement ID card cost?",
+   "evidence": [
+    "A replacement costs Rs 250"
+   ]
+  },
+  {
+   "type": "fact",
+   "document": "offices",
+   "text": "What discount does the canteen give?",
+   "evidence": [
+    "15% discount"
+   ]
+  },
+  {
+   "type": "fact",
+   "document": "leave",
+   "text": "How long is leave for adoptive parents?",
+   "evidence": [
+    "Adoptive parents receive 12 weeks"
+   ]
+  },
+  {
+   "type": "fact",
+   "document": "leave",
+   "text": "When does the leave year run?",
+   "evidence": [
+    "The leave year runs from April to March"
+   ]
+  },
+  {
+   "type": "fact",
+   "document": "expenses",
+   "text": "Is alcohol refunded?",
+   "evidence": [
+    "Alcohol is never refunded"
+   ]
+  },
+  {
+   "type": "fact",
+   "document": "expenses",
+   "text": "What is the limit for client meals?",
+   "evidence": [
+    "Client meals are limited to Rs 2,000 a person"
+   ]
+  },
+  {
+   "type": "fact",
+   "document": "expenses",
+   "text": "What does the travel insurance cover?",
+   "evidence": [
+    "covers medical care up to USD 100,000"
+   ]
+  },
+  {
+   "type": "fact",
+   "document": "oncall",
+   "text": "How much are on-call engineers paid a week?",
+   "evidence": [
+    "On-call engineers receive Rs 6,000 a week"
+   ]
+  },
+  {
+   "type": "fact",
+   "document": "oncall",
+   "text": "When does an on-call shift start?",
+   "evidence": [
+    "starts on Monday at 11 am"
+   ]
+  },
+  {
+   "type": "two_sentences",
+   "document": "offices",
+   "text": "What do I do until the new ID card is ready?",
+   "evidence": [
+    "ready in two working days",
+    "use a day pass"
+   ]
+  },
+  {
+   "type": "two_sentences",
+   "document": "leave",
+   "text": "What happens if I send the medical certificate late?",
+   "evidence": [
+    "A medical certificate is needed",
+    "counted as unpaid leave"
+   ]
+  },
+  {
+   "type": "two_sentences",
+   "document": "leave",
+   "text": "Casual leave in an emergency: whom do I tell and when do I apply?",
+   "evidence": [
+    "by phone before 10 am",
+    "apply in the portal when you return"
+   ]
+  },
+  {
+   "type": "two_sentences",
+   "document": "leave",
+   "text": "What happens to earned leave above the carry-forward limit?",
+   "evidence": [
+    "Up to 30 unused days",
+    "paid out with the April salary"
+   ]
+  },
+  {
+   "type": "two_sentences",
+   "document": "expenses",
+   "text": "When are claims paid and when are they refused?",
+   "evidence": [
+    "before the 20th",
+    "after 90 days is not paid"
+   ]
+  },
+  {
+   "type": "two_sentences",
+   "document": "oncall",
+   "text": "Can I roll back a database migration without approval?",
+   "evidence": [
+    "may roll back without approval",
+    "call the database team"
+   ]
+  },
+  {
+   "type": "two_sentences",
+   "document": "expenses",
+   "text": "What must a client meal claim contain?",
+   "evidence": [
+    "Client meals are limited",
+    "names of everyone who attended"
+   ]
+  },
+  {
+   "type": "section",
+   "document": "offices",
+   "text": "How much is parking in the Kochi office?",
+   "evidence": [
+    "Kochi office",
+    "Parking costs Rs 50"
+   ]
+  },
+  {
+   "type": "section",
+   "document": "offices",
+   "text": "How much is parking in the Pune office?",
+   "evidence": [
+    "Pune office",
+    "Parking costs Rs 30"
+   ]
+  },
+  {
+   "type": "section",
+   "document": "offices",
+   "text": "When is lunch served in the Kochi office?",
+   "evidence": [
+    "Kochi office",
+    "1 pm to 2.30 pm"
+   ]
+  },
+  {
+   "type": "section",
+   "document": "offices",
+   "text": "Do visitors to the Jaipur office need approval?",
+   "evidence": [
+    "Jaipur office",
+    "approval from the office manager"
+   ]
+  },
+  {
+   "type": "section",
+   "document": "leave",
+   "text": "How many sick leave days can be carried forward?",
+   "evidence": [
+    "sick leave",
+    "Up to 5 unused days"
+   ]
+  },
+  {
+   "type": "section",
+   "document": "leave",
+   "text": "How early do I apply for earned leave?",
+   "evidence": [
+    "earned leave",
+    "at least two weeks before"
+   ]
+  },
+  {
+   "type": "section",
+   "document": "expenses",
+   "text": "What is the meal allowance for international travel?",
+   "evidence": [
+    "International travel",
+    "USD 50 a day"
+   ]
+  },
+  {
+   "type": "section",
+   "document": "expenses",
+   "text": "What is the meal allowance for domestic travel?",
+   "evidence": [
+    "Domestic travel",
+    "Rs 1,200 a day"
+   ]
+  },
+  {
+   "type": "section",
+   "document": "oncall",
+   "text": "How often are updates posted for severity 2?",
+   "evidence": [
+    "severity 2",
+    "every 2 hours"
+   ]
+  },
+  {
+   "type": "section",
+   "document": "oncall",
+   "text": "When is the review due for severity 1?",
+   "evidence": [
+    "severity 1",
+    "within 3 working days"
+   ]
+  },
+  {
+   "type": "section",
+   "document": "oncall",
+   "text": "When is the review due for severity 2?",
+   "evidence": [
+    "severity 2",
+    "within 10 working days"
+   ]
+  },
+  {
+   "type": "section",
+   "document": "oncall",
+   "text": "How fast do I acknowledge a severity 1 page?",
+   "evidence": [
+    "severity 1",
+    "within 5 minutes"
+   ]
+  }
+ ]
+}
