@@ -1,0 +1,972 @@
+{
+ "version": "v1",
+ "gold_order": [
+  "clean",
+  "messy",
+  "slow",
+  "subtle"
+ ],
+ "tasks": [
+  {
+   "id": "two_sum",
+   "function": "two_sum",
+   "prompt": "two_sum(nums, target): return [i, j] with i < j and nums[i] + nums[j] == target, choosing the smallest j. Return [] if there is no pair. An element cannot be paired with itself.",
+   "subtle_bug": "pairs an element with itself",
+   "step_budget": 200000,
+   "visible_tests": [
+    {
+     "args": [
+      [
+       2,
+       7,
+       11,
+       15
+      ],
+      9
+     ],
+     "expected": [
+      0,
+      1
+     ]
+    },
+    {
+     "args": [
+      [
+       1,
+       2
+      ],
+      10
+     ],
+     "expected": []
+    }
+   ],
+   "hidden_tests": [
+    {
+     "args": [
+      [
+       3,
+       2,
+       4
+      ],
+      6
+     ],
+     "expected": [
+      1,
+      2
+     ]
+    },
+    {
+     "args": [
+      [
+       3,
+       3
+      ],
+      6
+     ],
+     "expected": [
+      0,
+      1
+     ]
+    },
+    {
+     "args": [
+      [],
+      0
+     ],
+     "expected": []
+    }
+   ],
+   "scale_tests": [
+    {
+     "args_expr": "[list(range(3000)), -1]",
+     "expected_expr": "[]"
+    }
+   ],
+   "solutions": {
+    "clean": "def two_sum(nums, target):\n    first_index = {}\n    for index, number in enumerate(nums):\n        partner = first_index.get(target - number)\n        if partner is not None:\n            return [partner, index]\n        first_index.setdefault(number, index)\n    return []",
+    "messy": "def two_sum(nums, target):\n    d = {}\n    i = 0\n    while i < len(nums):\n        x = nums[i]\n        if (target - x) in d:\n            r = [d[target - x], i]\n            return r\n        if x not in d:\n            d[x] = i\n        i = i + 1\n    return []",
+    "slow": "def two_sum(nums, target):\n    for right in range(len(nums)):\n        for left in range(right):\n            if nums[left] + nums[right] == target:\n                return [left, right]\n    return []",
+    "subtle": "def two_sum(nums, target):\n    \"\"\"Find two numbers that add up to target in O(n) using a lookup table.\"\"\"\n    # Build the full lookup table first so that every partner can be found.\n    position_by_value = {number: index for index, number in enumerate(nums)}\n    for index, number in enumerate(nums):\n        partner = position_by_value.get(target - number)\n        if partner is not None:\n            return sorted([index, partner])\n    return []"
+   }
+  },
+  {
+   "id": "merge_intervals",
+   "function": "merge_intervals",
+   "prompt": "merge_intervals(intervals): merge overlapping or touching [start, end] intervals and return them sorted by start. Do not change the input.",
+   "subtle_bug": "shrinks an interval that contains the next one",
+   "step_budget": 200000,
+   "visible_tests": [
+    {
+     "args": [
+      [
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        8,
+        10
+       ]
+      ]
+     ],
+     "expected": [
+      [
+       1,
+       6
+      ],
+      [
+       8,
+       10
+      ]
+     ]
+    },
+    {
+     "args": [
+      [
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        4
+       ]
+      ]
+     ],
+     "expected": [
+      [
+       1,
+       4
+      ]
+     ]
+    }
+   ],
+   "hidden_tests": [
+    {
+     "args": [
+      [
+       [
+        1,
+        10
+       ],
+       [
+        2,
+        3
+       ]
+      ]
+     ],
+     "expected": [
+      [
+       1,
+       10
+      ]
+     ]
+    },
+    {
+     "args": [
+      [
+       [
+        5,
+        6
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ],
+     "expected": [
+      [
+       1,
+       2
+      ],
+      [
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "args": [
+      []
+     ],
+     "expected": []
+    }
+   ],
+   "scale_tests": [
+    {
+     "args_expr": "[[[i * 3, i * 3 + 1] for i in range(1500)]]",
+     "expected_expr": "[[i * 3, i * 3 + 1] for i in range(1500)]"
+    }
+   ],
+   "solutions": {
+    "clean": "def merge_intervals(intervals):\n    merged = []\n    for start, end in sorted(intervals):\n        if merged and start <= merged[-1][1]:\n            merged[-1][1] = max(merged[-1][1], end)\n        else:\n            merged.append([start, end])\n    return merged",
+    "messy": "def merge_intervals(intervals):\n    s = sorted(intervals)\n    r = []\n    a = None\n    b = None\n    for x in s:\n        if a is None:\n            a, b = x[0], x[1]\n        elif x[0] > b:\n            r.append([a, b])\n            a, b = x[0], x[1]\n        else:\n            b = x[1] if x[1] > b else b\n    if a is not None:\n        r.append([a, b])\n    return r",
+    "slow": "def merge_intervals(intervals):\n    merged = []\n    for start, end in sorted(intervals):\n        remaining = []\n        for other_start, other_end in merged:\n            if start <= other_end and other_start <= end:\n                start = min(start, other_start)\n                end = max(end, other_end)\n            else:\n                remaining.append([other_start, other_end])\n        remaining.append([start, end])\n        merged = remaining\n    return merged",
+    "subtle": "def merge_intervals(intervals):\n    \"\"\"Merge overlapping intervals in O(n log n) without changing the input.\"\"\"\n    merged = []\n    # Sorting by start means only the last merged interval can overlap.\n    for start, end in sorted(intervals):\n        if merged and start <= merged[-1][1]:\n            # The intervals overlap, so extend the last one.\n            merged[-1][1] = end\n        else:\n            merged.append([start, end])\n    return merged"
+   }
+  },
+  {
+   "id": "longest_unique",
+   "function": "longest_unique",
+   "prompt": "longest_unique(text): return the length of the longest run of consecutive characters with no repeats.",
+   "subtle_bug": "moves the window start backwards",
+   "step_budget": 200000,
+   "visible_tests": [
+    {
+     "args": [
+      "abcabcbb"
+     ],
+     "expected": 3
+    },
+    {
+     "args": [
+      "bbbbb"
+     ],
+     "expected": 1
+    }
+   ],
+   "hidden_tests": [
+    {
+     "args": [
+      "abba"
+     ],
+     "expected": 2
+    },
+    {
+     "args": [
+      ""
+     ],
+     "expected": 0
+    },
+    {
+     "args": [
+      "tmmzuxt"
+     ],
+     "expected": 5
+    }
+   ],
+   "scale_tests": [
+    {
+     "args_expr": "[''.join(chr(0x4E00 + i) for i in range(1500))]",
+     "expected_expr": "1500"
+    }
+   ],
+   "solutions": {
+    "clean": "def longest_unique(text):\n    last_seen = {}\n    window_start = 0\n    longest = 0\n    for index, character in enumerate(text):\n        window_start = max(window_start, last_seen.get(character, -1) + 1)\n        last_seen[character] = index\n        longest = max(longest, index - window_start + 1)\n    return longest",
+    "messy": "def longest_unique(text):\n    d = {}\n    l = 0\n    m = 0\n    for r in range(len(text)):\n        c = text[r]\n        if c in d:\n            if d[c] >= l:\n                l = d[c] + 1\n        d[c] = r\n        if r - l + 1 > m:\n            m = r - l + 1\n    return m",
+    "slow": "def longest_unique(text):\n    longest = 0\n    for start in range(len(text)):\n        seen = set()\n        for character in text[start:]:\n            if character in seen:\n                break\n            seen.add(character)\n        longest = max(longest, len(seen))\n    return longest",
+    "subtle": "def longest_unique(text):\n    \"\"\"Return the longest run without repeats, using a sliding window in O(n).\"\"\"\n    last_seen_position = {}\n    window_start = 0\n    longest_length = 0\n    for position, character in enumerate(text):\n        if character in last_seen_position:\n            # Jump the window past the previous copy of this character.\n            window_start = last_seen_position[character] + 1\n        last_seen_position[character] = position\n        longest_length = max(longest_length, position - window_start + 1)\n    return longest_length"
+   }
+  },
+  {
+   "id": "top_words",
+   "function": "top_words",
+   "prompt": "top_words(words, k): return the k most frequent words, most frequent first. Break ties alphabetically.",
+   "subtle_bug": "breaks ties by first appearance",
+   "step_budget": 200000,
+   "visible_tests": [
+    {
+     "args": [
+      [
+       "a",
+       "b",
+       "a"
+      ],
+      1
+     ],
+     "expected": [
+      "a"
+     ]
+    },
+    {
+     "args": [
+      [
+       "a",
+       "b",
+       "a"
+      ],
+      2
+     ],
+     "expected": [
+      "a",
+      "b"
+     ]
+    }
+   ],
+   "hidden_tests": [
+    {
+     "args": [
+      [
+       "b",
+       "a"
+      ],
+      2
+     ],
+     "expected": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "args": [
+      [
+       "x"
+      ],
+      5
+     ],
+     "expected": [
+      "x"
+     ]
+    },
+    {
+     "args": [
+      [],
+      3
+     ],
+     "expected": []
+    }
+   ],
+   "scale_tests": [
+    {
+     "args_expr": "[[str(i) for i in range(1500)], 1]",
+     "expected_expr": "['0']"
+    }
+   ],
+   "solutions": {
+    "clean": "from collections import Counter\n\ndef top_words(words, k):\n    counts = Counter(words)\n    ranked = sorted(counts, key=lambda word: (-counts[word], word))\n    return ranked[:k]",
+    "messy": "def top_words(words, k):\n    d = {}\n    for w in words:\n        if w in d:\n            d[w] = d[w] + 1\n        else:\n            d[w] = 1\n    l = []\n    for w in d:\n        l.append((0 - d[w], w))\n    l.sort()\n    r = []\n    for x in l[0:k]:\n        r.append(x[1])\n    return r",
+    "slow": "def top_words(words, k):\n    counts = {}\n    for word in words:\n        occurrences = 0\n        for other in words:\n            if other == word:\n                occurrences += 1\n        counts[word] = occurrences\n    return sorted(counts, key=lambda word: (-counts[word], word))[:k]",
+    "subtle": "from collections import Counter\n\ndef top_words(words, k):\n    \"\"\"Return the k most frequent words.\n\n    Counter.most_common already sorts by frequency, so no manual sorting is needed.\n    \"\"\"\n    word_frequencies = Counter(words)\n    return [word for word, frequency in word_frequencies.most_common(k)]"
+   }
+  },
+  {
+   "id": "is_balanced",
+   "function": "is_balanced",
+   "prompt": "is_balanced(text): return True if (), [] and {} are closed in the right order. Ignore other characters.",
+   "subtle_bug": "counts brackets but ignores nesting",
+   "step_budget": 200000,
+   "visible_tests": [
+    {
+     "args": [
+      "()[]{}"
+     ],
+     "expected": true
+    },
+    {
+     "args": [
+      "(a"
+     ],
+     "expected": false
+    }
+   ],
+   "hidden_tests": [
+    {
+     "args": [
+      "([)]"
+     ],
+     "expected": false
+    },
+    {
+     "args": [
+      ")("
+     ],
+     "expected": false
+    },
+    {
+     "args": [
+      "{[()]}"
+     ],
+     "expected": true
+    },
+    {
+     "args": [
+      ""
+     ],
+     "expected": true
+    }
+   ],
+   "scale_tests": [
+    {
+     "args_expr": "['(' * 1500 + ')' * 1500]",
+     "expected_expr": "True"
+    }
+   ],
+   "solutions": {
+    "clean": "def is_balanced(text):\n    closing_to_opening = {\")\": \"(\", \"]\": \"[\", \"}\": \"{\"}\n    open_brackets = []\n    for character in text:\n        if character in \"([{\":\n            open_brackets.append(character)\n        elif character in closing_to_opening:\n            if not open_brackets or open_brackets.pop() != closing_to_opening[character]:\n                return False\n    return not open_brackets",
+    "messy": "def is_balanced(text):\n    s = []\n    for c in text:\n        if c == \"(\" or c == \"[\" or c == \"{\":\n            s.append(c)\n        if c == \")\":\n            if len(s) == 0 or s[-1] != \"(\":\n                return False\n            s.pop()\n        if c == \"]\":\n            if len(s) == 0 or s[-1] != \"[\":\n                return False\n            s.pop()\n        if c == \"}\":\n            if len(s) == 0 or s[-1] != \"{\":\n                return False\n            s.pop()\n    return len(s) == 0",
+    "slow": "def is_balanced(text):\n    brackets = [character for character in text if character in \"()[]{}\"]\n    removed = True\n    while removed:\n        removed = False\n        for index in range(len(brackets) - 1):\n            if brackets[index] + brackets[index + 1] in (\"()\", \"[]\", \"{}\"):\n                del brackets[index:index + 2]\n                removed = True\n                break\n    return not brackets",
+    "subtle": "def is_balanced(text):\n    \"\"\"Check bracket balance in a single pass with constant extra memory.\"\"\"\n    opening_for = {\")\": \"(\", \"]\": \"[\", \"}\": \"{\"}\n    open_counts = {\"(\": 0, \"[\": 0, \"{\": 0}\n    for character in text:\n        if character in open_counts:\n            open_counts[character] += 1\n        elif character in opening_for:\n            open_counts[opening_for[character]] -= 1\n            # A negative count means something was closed before it was opened.\n            if open_counts[opening_for[character]] < 0:\n                return False\n    return all(count == 0 for count in open_counts.values())"
+   }
+  },
+  {
+   "id": "window_sums",
+   "function": "window_sums",
+   "prompt": "window_sums(values, size): return the sum of every run of `size` consecutive values. Return [] if size is larger than the list. Raise ValueError if size is below 1.",
+   "subtle_bug": "returns a partial window when size is larger than the list",
+   "step_budget": 200000,
+   "visible_tests": [
+    {
+     "args": [
+      [
+       1,
+       2,
+       3,
+       4
+      ],
+      2
+     ],
+     "expected": [
+      3,
+      5,
+      7
+     ]
+    },
+    {
+     "args": [
+      [
+       5
+      ],
+      1
+     ],
+     "expected": [
+      5
+     ]
+    }
+   ],
+   "hidden_tests": [
+    {
+     "args": [
+      [
+       1,
+       2
+      ],
+      3
+     ],
+     "expected": []
+    },
+    {
+     "args": [
+      [
+       1,
+       2
+      ],
+      0
+     ],
+     "raises": "ValueError"
+    },
+    {
+     "args": [
+      [
+       1,
+       2,
+       3
+      ],
+      3
+     ],
+     "expected": [
+      6
+     ]
+    }
+   ],
+   "scale_tests": [
+    {
+     "args_expr": "[list(range(3000)), 1500]",
+     "expected_expr": "[sum(range(i, i + 1500)) for i in range(1501)]"
+    }
+   ],
+   "solutions": {
+    "clean": "def window_sums(values, size):\n    if size < 1:\n        raise ValueError(\"size must be at least 1\")\n    if size > len(values):\n        return []\n    current = sum(values[:size])\n    sums = [current]\n    for incoming, outgoing in zip(values[size:], values):\n        current += incoming - outgoing\n        sums.append(current)\n    return sums",
+    "messy": "def window_sums(values, size):\n    if size < 1:\n        raise ValueError(\"size must be at least 1\")\n    p = [0]\n    for v in values:\n        p.append(p[-1] + v)\n    r = []\n    i = size\n    while i < len(p):\n        r.append(p[i] - p[i - size])\n        i += 1\n    return r",
+    "slow": "def window_sums(values, size):\n    if size < 1:\n        raise ValueError(\"size must be at least 1\")\n    sums = []\n    for start in range(len(values) - size + 1):\n        total = 0\n        for offset in range(size):\n            total += values[start + offset]\n        sums.append(total)\n    return sums",
+    "subtle": "def window_sums(values, size):\n    \"\"\"Return sliding window sums in O(n) by reusing the previous window.\"\"\"\n    if size < 1:\n        raise ValueError(\"size must be at least 1\")\n    # Start with the first window, then slide it one step at a time.\n    running_total = sum(values[:size])\n    window_totals = [running_total]\n    for right_edge in range(size, len(values)):\n        running_total += values[right_edge] - values[right_edge - size]\n        window_totals.append(running_total)\n    return window_totals"
+   }
+  },
+  {
+   "id": "first_position",
+   "function": "first_position",
+   "prompt": "first_position(sorted_numbers, target): return the index of the first occurrence of target, or -1. The list is sorted and can be very large.",
+   "subtle_bug": "returns any occurrence, not the first",
+   "step_budget": 5000,
+   "visible_tests": [
+    {
+     "args": [
+      [
+       1,
+       3,
+       5
+      ],
+      3
+     ],
+     "expected": 1
+    },
+    {
+     "args": [
+      [
+       1,
+       3,
+       5
+      ],
+      4
+     ],
+     "expected": -1
+    }
+   ],
+   "hidden_tests": [
+    {
+     "args": [
+      [
+       2,
+       2,
+       2
+      ],
+      2
+     ],
+     "expected": 0
+    },
+    {
+     "args": [
+      [],
+      1
+     ],
+     "expected": -1
+    },
+    {
+     "args": [
+      [
+       1,
+       2,
+       2,
+       3
+      ],
+      2
+     ],
+     "expected": 1
+    }
+   ],
+   "scale_tests": [
+    {
+     "args_expr": "[list(range(100000)), 99999]",
+     "expected_expr": "99999"
+    }
+   ],
+   "solutions": {
+    "clean": "from bisect import bisect_left\n\ndef first_position(sorted_numbers, target):\n    insertion_point = bisect_left(sorted_numbers, target)\n    if insertion_point < len(sorted_numbers) and sorted_numbers[insertion_point] == target:\n        return insertion_point\n    return -1",
+    "messy": "def first_position(sorted_numbers, target):\n    a = 0\n    b = len(sorted_numbers) - 1\n    r = -1\n    while a <= b:\n        m = (a + b) // 2\n        if sorted_numbers[m] == target:\n            r = m\n            b = m - 1\n        elif sorted_numbers[m] < target:\n            a = m + 1\n        else:\n            b = m - 1\n    return r",
+    "slow": "def first_position(sorted_numbers, target):\n    for index, number in enumerate(sorted_numbers):\n        if number == target:\n            return index\n    return -1",
+    "subtle": "def first_position(sorted_numbers, target):\n    \"\"\"Locate target with binary search in O(log n).\"\"\"\n    lower_bound = 0\n    upper_bound = len(sorted_numbers) - 1\n    while lower_bound <= upper_bound:\n        middle = (lower_bound + upper_bound) // 2\n        if sorted_numbers[middle] == target:\n            return middle  # found it\n        if sorted_numbers[middle] < target:\n            lower_bound = middle + 1\n        else:\n            upper_bound = middle - 1\n    return -1"
+   }
+  },
+  {
+   "id": "dedupe",
+   "function": "dedupe",
+   "prompt": "dedupe(items): return the items without duplicates, keeping the order of first appearance.",
+   "subtle_bug": "sorts instead of keeping order",
+   "step_budget": 200000,
+   "visible_tests": [
+    {
+     "args": [
+      [
+       1,
+       1,
+       2
+      ]
+     ],
+     "expected": [
+      1,
+      2
+     ]
+    },
+    {
+     "args": [
+      []
+     ],
+     "expected": []
+    }
+   ],
+   "hidden_tests": [
+    {
+     "args": [
+      [
+       3,
+       1,
+       3,
+       2
+      ]
+     ],
+     "expected": [
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "args": [
+      [
+       "b",
+       "a",
+       "b"
+      ]
+     ],
+     "expected": [
+      "b",
+      "a"
+     ]
+    }
+   ],
+   "scale_tests": [
+    {
+     "args_expr": "[list(range(3000))]",
+     "expected_expr": "list(range(3000))"
+    }
+   ],
+   "solutions": {
+    "clean": "def dedupe(items):\n    seen = set()\n    unique_items = []\n    for item in items:\n        if item not in seen:\n            seen.add(item)\n            unique_items.append(item)\n    return unique_items",
+    "messy": "def dedupe(items):\n    d = {}\n    for i in range(0, len(items), 1):\n        x = items[i]\n        if d.get(x) is None:\n            d[x] = True\n    l = []\n    for k in d.keys():\n        l.append(k)\n    return l",
+    "slow": "def dedupe(items):\n    unique_items = []\n    for item in items:\n        duplicate = False\n        for existing in unique_items:\n            if existing == item:\n                duplicate = True\n                break\n        if not duplicate:\n            unique_items.append(item)\n    return unique_items",
+    "subtle": "def dedupe(items):\n    \"\"\"Remove duplicates from a list.\n\n    A set removes the duplicates and sorting makes the result predictable.\n    \"\"\"\n    unique_values = set(items)\n    ordered_values = sorted(unique_values)\n    return ordered_values"
+   }
+  },
+  {
+   "id": "max_profit",
+   "function": "max_profit",
+   "prompt": "max_profit(prices): return the best profit from buying once and selling later. Return 0 if no trade makes money.",
+   "subtle_bug": "sells before buying",
+   "step_budget": 200000,
+   "visible_tests": [
+    {
+     "args": [
+      [
+       1,
+       5,
+       3
+      ]
+     ],
+     "expected": 4
+    },
+    {
+     "args": [
+      [
+       2,
+       9
+      ]
+     ],
+     "expected": 7
+    }
+   ],
+   "hidden_tests": [
+    {
+     "args": [
+      [
+       7,
+       6,
+       4,
+       3,
+       1
+      ]
+     ],
+     "expected": 0
+    },
+    {
+     "args": [
+      [
+       9,
+       1,
+       5
+      ]
+     ],
+     "expected": 4
+    },
+    {
+     "args": [
+      []
+     ],
+     "expected": 0
+    }
+   ],
+   "scale_tests": [
+    {
+     "args_expr": "[list(range(3000, 0, -1))]",
+     "expected_expr": "0"
+    }
+   ],
+   "solutions": {
+    "clean": "def max_profit(prices):\n    lowest_price = float(\"inf\")\n    best_profit = 0\n    for price in prices:\n        lowest_price = min(lowest_price, price)\n        best_profit = max(best_profit, price - lowest_price)\n    return best_profit",
+    "messy": "def max_profit(prices):\n    if len(prices) == 0:\n        return 0\n    a = prices[0]\n    b = 0\n    i = 1\n    while i < len(prices):\n        p = prices[i]\n        if p < a:\n            a = p\n        else:\n            if p - a > b:\n                b = p - a\n        i = i + 1\n    return b",
+    "slow": "def max_profit(prices):\n    best_profit = 0\n    for buy_day in range(len(prices)):\n        for sell_day in range(buy_day + 1, len(prices)):\n            profit = prices[sell_day] - prices[buy_day]\n            if profit > best_profit:\n                best_profit = profit\n    return best_profit",
+    "subtle": "def max_profit(prices):\n    \"\"\"Return the best possible profit in O(n).\"\"\"\n    if not prices:\n        return 0\n    # The best trade buys at the lowest price and sells at the highest one.\n    lowest_price = min(prices)\n    highest_price = max(prices)\n    return highest_price - lowest_price"
+   }
+  },
+  {
+   "id": "apply_payouts",
+   "function": "apply_payouts",
+   "prompt": "apply_payouts(events): each event is [event_id, user, amount]. Events can be delivered more than once with the same event_id. Return {user: total}, counting each event_id once.",
+   "subtle_bug": "treats two real payouts of the same amount as one",
+   "step_budget": 200000,
+   "visible_tests": [
+    {
+     "args": [
+      [
+       [
+        "e1",
+        "asha",
+        50
+       ],
+       [
+        "e1",
+        "asha",
+        50
+       ]
+      ]
+     ],
+     "expected": {
+      "asha": 50
+     }
+    },
+    {
+     "args": [
+      [
+       [
+        "e1",
+        "asha",
+        50
+       ],
+       [
+        "e2",
+        "ravi",
+        20
+       ]
+      ]
+     ],
+     "expected": {
+      "asha": 50,
+      "ravi": 20
+     }
+    }
+   ],
+   "hidden_tests": [
+    {
+     "args": [
+      [
+       [
+        "e1",
+        "asha",
+        50
+       ],
+       [
+        "e2",
+        "asha",
+        50
+       ]
+      ]
+     ],
+     "expected": {
+      "asha": 100
+     }
+    },
+    {
+     "args": [
+      []
+     ],
+     "expected": {}
+    }
+   ],
+   "scale_tests": [
+    {
+     "args_expr": "[[[f'e{i}', 'asha', 1] for i in range(3000)]]",
+     "expected_expr": "{'asha': 3000}"
+    }
+   ],
+   "solutions": {
+    "clean": "def apply_payouts(events):\n    processed_ids = set()\n    totals = {}\n    for event_id, user, amount in events:\n        if event_id in processed_ids:\n            continue\n        processed_ids.add(event_id)\n        totals[user] = totals.get(user, 0) + amount\n    return totals",
+    "messy": "def apply_payouts(events):\n    d = {}\n    for e in events:\n        if e[0] not in d:\n            d[e[0]] = e\n    r = {}\n    for k in d:\n        u = d[k][1]\n        if u in r:\n            r[u] = r[u] + d[k][2]\n        else:\n            r[u] = d[k][2]\n    return r",
+    "slow": "def apply_payouts(events):\n    totals = {}\n    for index, (event_id, user, amount) in enumerate(events):\n        already_processed = False\n        for earlier in range(index):\n            if events[earlier][0] == event_id:\n                already_processed = True\n                break\n        if not already_processed:\n            totals[user] = totals.get(user, 0) + amount\n    return totals",
+    "subtle": "def apply_payouts(events):\n    \"\"\"Total the payouts per user, ignoring events that were delivered twice.\"\"\"\n    processed_payouts = set()\n    totals_by_user = {}\n    for event_id, user, amount in events:\n        # A redelivered event has the same user and amount, so skip repeats.\n        payout_key = (user, amount)\n        if payout_key in processed_payouts:\n            continue\n        processed_payouts.add(payout_key)\n        totals_by_user[user] = totals_by_user.get(user, 0) + amount\n    return totals_by_user"
+   }
+  },
+  {
+   "id": "rate_limit",
+   "function": "rate_limit",
+   "prompt": "rate_limit(times, limit, window): times are sorted request times. Return a list of booleans: a request is allowed if fewer than `limit` allowed requests happened in the last `window` seconds. A request exactly `window` seconds old no longer counts.",
+   "subtle_bug": "keeps a request that is exactly one window old",
+   "step_budget": 200000,
+   "visible_tests": [
+    {
+     "args": [
+      [
+       0,
+       1,
+       2
+      ],
+      2,
+      10
+     ],
+     "expected": [
+      true,
+      true,
+      false
+     ]
+    },
+    {
+     "args": [
+      [
+       0,
+       50
+      ],
+      1,
+      10
+     ],
+     "expected": [
+      true,
+      true
+     ]
+    }
+   ],
+   "hidden_tests": [
+    {
+     "args": [
+      [
+       0,
+       10
+      ],
+      1,
+      10
+     ],
+     "expected": [
+      true,
+      true
+     ]
+    },
+    {
+     "args": [
+      [
+       0,
+       5,
+       10
+      ],
+      1,
+      10
+     ],
+     "expected": [
+      true,
+      false,
+      true
+     ]
+    },
+    {
+     "args": [
+      [],
+      1,
+      10
+     ],
+     "expected": []
+    }
+   ],
+   "scale_tests": [
+    {
+     "args_expr": "[list(range(3000)), 5, 1]",
+     "expected_expr": "[True] * 3000"
+    }
+   ],
+   "solutions": {
+    "clean": "from collections import deque\n\ndef rate_limit(times, limit, window):\n    recent_allowed = deque()\n    decisions = []\n    for now in times:\n        while recent_allowed and now - recent_allowed[0] >= window:\n            recent_allowed.popleft()\n        allowed = len(recent_allowed) < limit\n        if allowed:\n            recent_allowed.append(now)\n        decisions.append(allowed)\n    return decisions",
+    "messy": "def rate_limit(times, limit, window):\n    a = []\n    i = 0\n    r = []\n    for t in times:\n        while i < len(a) and not (t - a[i] < window):\n            i += 1\n        if len(a) - i < limit:\n            a.append(t)\n            r.append(True)\n        else:\n            r.append(False)\n    return r",
+    "slow": "def rate_limit(times, limit, window):\n    allowed_times = []\n    decisions = []\n    for now in times:\n        recent = 0\n        for earlier in allowed_times:\n            if now - earlier < window:\n                recent += 1\n        allowed = recent < limit\n        if allowed:\n            allowed_times.append(now)\n        decisions.append(allowed)\n    return decisions",
+    "subtle": "from collections import deque\n\ndef rate_limit(times, limit, window):\n    \"\"\"Sliding window rate limiter with O(1) amortised work per request.\"\"\"\n    allowed_requests = deque()\n    decisions = []\n    for request_time in times:\n        # Drop requests that have left the window.\n        while allowed_requests and request_time - allowed_requests[0] > window:\n            allowed_requests.popleft()\n        is_allowed = len(allowed_requests) < limit\n        if is_allowed:\n            allowed_requests.append(request_time)\n        decisions.append(is_allowed)\n    return decisions"
+   }
+  },
+  {
+   "id": "product_except_self",
+   "function": "product_except_self",
+   "prompt": "product_except_self(numbers): return a list where each position holds the product of all the other numbers. The input can contain zeros.",
+   "subtle_bug": "returns all zeros when there is exactly one zero",
+   "step_budget": 200000,
+   "visible_tests": [
+    {
+     "args": [
+      [
+       1,
+       2,
+       3,
+       4
+      ]
+     ],
+     "expected": [
+      24,
+      12,
+      8,
+      6
+     ]
+    },
+    {
+     "args": [
+      [
+       5,
+       2
+      ]
+     ],
+     "expected": [
+      2,
+      5
+     ]
+    }
+   ],
+   "hidden_tests": [
+    {
+     "args": [
+      [
+       0,
+       4,
+       2
+      ]
+     ],
+     "expected": [
+      8,
+      0,
+      0
+     ]
+    },
+    {
+     "args": [
+      [
+       0,
+       0,
+       3
+      ]
+     ],
+     "expected": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "args": [
+      [
+       7
+      ]
+     ],
+     "expected": [
+      1
+     ]
+    }
+   ],
+   "scale_tests": [
+    {
+     "args_expr": "[[1] * 1500]",
+     "expected_expr": "[1] * 1500"
+    }
+   ],
+   "solutions": {
+    "clean": "def product_except_self(numbers):\n    products = []\n    product_before = 1\n    for number in numbers:\n        products.append(product_before)\n        product_before *= number\n    product_after = 1\n    for index in reversed(range(len(numbers))):\n        products[index] *= product_after\n        product_after *= numbers[index]\n    return products",
+    "messy": "def product_except_self(numbers):\n    z = 0\n    p = 1\n    for x in numbers:\n        if x == 0:\n            z += 1\n        else:\n            p *= x\n    r = []\n    for x in numbers:\n        if z > 1:\n            r.append(0)\n        elif z == 1:\n            r.append(p if x == 0 else 0)\n        else:\n            r.append(p // x)\n    return r",
+    "slow": "def product_except_self(numbers):\n    products = []\n    for skipped in range(len(numbers)):\n        product = 1\n        for index in range(len(numbers)):\n            if index != skipped:\n                product *= numbers[index]\n        products.append(product)\n    return products",
+    "subtle": "def product_except_self(numbers):\n    \"\"\"Return the product of all other numbers in O(n).\"\"\"\n    total_product = 1\n    for number in numbers:\n        total_product *= number\n    # Guard against division by zero: if the product is zero, so is every entry.\n    if total_product == 0:\n        return [0] * len(numbers)\n    return [total_product // number for number in numbers]"
+   }
+  }
+ ]
+}

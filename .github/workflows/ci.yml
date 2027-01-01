@@ -22,5 +22,7 @@ jobs:
         run: |
           python challenges/01-hallucination-detection/experiments/run_benchmark.py --out /tmp/bench
           python scripts/compare_results.py challenges/01-hallucination-detection/results/mock-run.json /tmp/bench/mock-run.json
+          python challenges/02-llm-evaluation/experiments/run_benchmark.py --out /tmp/bench02
+          python scripts/compare_results.py challenges/02-llm-evaluation/results/mock-run.json /tmp/bench02/mock-run.json
           python challenges/10-multi-agent/experiments/run_benchmark.py --out /tmp/bench10
           python scripts/compare_results.py challenges/10-multi-agent/results/mock-run.json /tmp/bench10/mock-run.json

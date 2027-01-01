@@ -11,7 +11,7 @@ Each challenge takes one problem that shows up when you ship LLM features (hallu
 | # | Challenge | Status | Core question |
 |---|---|---|---|
 | 01 | [Hallucination detection](challenges/01-hallucination-detection/) | ✅ Ready | Which detection method catches unsupported claims, and at what cost? |
-| 02 | [LLM response evaluation](challenges/02-llm-evaluation/) | Planned | How do you build an eval suite you can trust? |
+| 02 | [LLM response evaluation](challenges/02-llm-evaluation/) | ✅ Ready | Which way of ranking AI-written code can you trust? |
 | 03 | [RAG retrieval](challenges/03-rag-retrieval/) | Planned | Does hybrid search or re-ranking actually improve answers? |
 | 04 | [Chunking strategies](challenges/04-chunking-strategies/) | Planned | Fixed, recursive or semantic chunks: what changes recall? |
 | 05 | [Prompt injection defense](challenges/05-prompt-injection/) | Planned | Which defenses hold up against a red-team set? |
@@ -35,6 +35,7 @@ pip install -e ".[dev]"
 
 pytest                                   # all tests, fully offline
 make bench-01                            # re-run the Challenge 01 mock benchmark
+make bench-02                            # re-run the Challenge 02 mock benchmark
 make bench-10                            # re-run the Challenge 10 mock benchmark
 ```
 
@@ -59,7 +60,7 @@ llm-engineering-lab/
 │   │   ├── results/           # generated results (never hand-edited)
 │   │   ├── tests/
 │   │   └── Dockerfile
-│   └── 02-.../ ... 12-.../    # planned
+│   └── 02-.../ ... 12-.../    # same layout once built
 ├── datasets/                  # benchmark datasets (JSONL), versioned
 ├── benchmarks/                # cross-challenge results index
 ├── shared/llm_lab/            # provider abstractions, text utils, metrics

@@ -1,0 +1,232 @@
+{
+ "run": {
+  "provider": "mock",
+  "model": "mock-1",
+  "prompt_version": "v1",
+  "tasks": 12,
+  "commit": "7075705",
+  "python": "3.12.3",
+  "timestamp": "2027-01-01T18:36:13+00:00"
+ },
+ "results": {
+  "none": {
+   "visible_tests": {
+    "correct": 0,
+    "wrong": 0,
+    "tie": 144,
+    "bug_preferred": 0,
+    "order_flips": 0,
+    "comparisons": 144,
+    "judge_calls": 0,
+    "missed_by_pair": {
+     "clean>messy": 24,
+     "clean>slow": 24,
+     "clean>subtle": 24,
+     "messy>slow": 24,
+     "messy>subtle": 24,
+     "slow>subtle": 24
+    }
+   },
+   "execution": {
+    "correct": 120,
+    "wrong": 0,
+    "tie": 24,
+    "bug_preferred": 0,
+    "order_flips": 0,
+    "comparisons": 144,
+    "judge_calls": 0,
+    "missed_by_pair": {
+     "clean>messy": 24
+    }
+   }
+  },
+  "readability": {
+   "judge_once": {
+    "correct": 46,
+    "wrong": 96,
+    "tie": 2,
+    "bug_preferred": 64,
+    "order_flips": 0,
+    "comparisons": 144,
+    "judge_calls": 144,
+    "missed_by_pair": {
+     "clean>subtle": 20,
+     "messy>slow": 24,
+     "messy>subtle": 24,
+     "slow>subtle": 22,
+     "clean>slow": 8
+    }
+   },
+   "judge_swapped": {
+    "correct": 46,
+    "wrong": 96,
+    "tie": 2,
+    "bug_preferred": 64,
+    "order_flips": 0,
+    "comparisons": 144,
+    "judge_calls": 288,
+    "missed_by_pair": {
+     "clean>subtle": 20,
+     "messy>slow": 24,
+     "messy>subtle": 24,
+     "slow>subtle": 22,
+     "clean>slow": 8
+    }
+   },
+   "hybrid": {
+    "correct": 144,
+    "wrong": 0,
+    "tie": 0,
+    "bug_preferred": 0,
+    "order_flips": 0,
+    "comparisons": 144,
+    "judge_calls": 48,
+    "missed_by_pair": {}
+   }
+  },
+  "first_position": {
+   "judge_once": {
+    "correct": 72,
+    "wrong": 72,
+    "tie": 0,
+    "bug_preferred": 36,
+    "order_flips": 72,
+    "comparisons": 144,
+    "judge_calls": 144,
+    "missed_by_pair": {
+     "clean>messy": 12,
+     "clean>slow": 12,
+     "clean>subtle": 12,
+     "messy>slow": 12,
+     "messy>subtle": 12,
+     "slow>subtle": 12
+    }
+   },
+   "judge_swapped": {
+    "correct": 0,
+    "wrong": 0,
+    "tie": 144,
+    "bug_preferred": 0,
+    "order_flips": 0,
+    "comparisons": 144,
+    "judge_calls": 288,
+    "missed_by_pair": {
+     "clean>messy": 24,
+     "clean>slow": 24,
+     "clean>subtle": 24,
+     "messy>slow": 24,
+     "messy>subtle": 24,
+     "slow>subtle": 24
+    }
+   },
+   "hybrid": {
+    "correct": 120,
+    "wrong": 0,
+    "tie": 24,
+    "bug_preferred": 0,
+    "order_flips": 0,
+    "comparisons": 144,
+    "judge_calls": 48,
+    "missed_by_pair": {
+     "clean>messy": 24
+    }
+   }
+  },
+  "longest": {
+   "judge_once": {
+    "correct": 38,
+    "wrong": 106,
+    "tie": 0,
+    "bug_preferred": 66,
+    "order_flips": 0,
+    "comparisons": 144,
+    "judge_calls": 144,
+    "missed_by_pair": {
+     "clean>subtle": 24,
+     "messy>subtle": 24,
+     "slow>subtle": 18,
+     "clean>messy": 12,
+     "clean>slow": 12,
+     "messy>slow": 16
+    }
+   },
+   "judge_swapped": {
+    "correct": 38,
+    "wrong": 106,
+    "tie": 0,
+    "bug_preferred": 66,
+    "order_flips": 0,
+    "comparisons": 144,
+    "judge_calls": 288,
+    "missed_by_pair": {
+     "clean>subtle": 24,
+     "messy>subtle": 24,
+     "slow>subtle": 18,
+     "clean>messy": 12,
+     "clean>slow": 12,
+     "messy>slow": 16
+    }
+   },
+   "hybrid": {
+    "correct": 132,
+    "wrong": 12,
+    "tie": 0,
+    "bug_preferred": 0,
+    "order_flips": 0,
+    "comparisons": 144,
+    "judge_calls": 48,
+    "missed_by_pair": {
+     "clean>messy": 12
+    }
+   }
+  },
+  "never_json": {
+   "judge_once": {
+    "correct": 0,
+    "wrong": 0,
+    "tie": 144,
+    "bug_preferred": 0,
+    "order_flips": 0,
+    "comparisons": 144,
+    "judge_calls": 288,
+    "missed_by_pair": {
+     "clean>messy": 24,
+     "clean>slow": 24,
+     "clean>subtle": 24,
+     "messy>slow": 24,
+     "messy>subtle": 24,
+     "slow>subtle": 24
+    }
+   },
+   "judge_swapped": {
+    "correct": 0,
+    "wrong": 0,
+    "tie": 144,
+    "bug_preferred": 0,
+    "order_flips": 0,
+    "comparisons": 144,
+    "judge_calls": 576,
+    "missed_by_pair": {
+     "clean>messy": 24,
+     "clean>slow": 24,
+     "clean>subtle": 24,
+     "messy>slow": 24,
+     "messy>subtle": 24,
+     "slow>subtle": 24
+    }
+   },
+   "hybrid": {
+    "correct": 120,
+    "wrong": 0,
+    "tie": 24,
+    "bug_preferred": 0,
+    "order_flips": 0,
+    "comparisons": 144,
+    "judge_calls": 96,
+    "missed_by_pair": {
+     "clean>messy": 24
+    }
+   }
+  }
+ }
+}
