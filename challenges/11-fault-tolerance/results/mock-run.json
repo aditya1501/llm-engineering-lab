@@ -1,0 +1,250 @@
+{
+ "run": {
+  "mode": "mock",
+  "commit": "18f49d5",
+  "python": "3.12.3",
+  "timestamp": "2027-01-01T18:51:39+00:00"
+ },
+ "results": [
+  {
+   "Trouble": "random_errors",
+   "Policy": "no_protection",
+   "Answered": "82.3%",
+   "95% of users waited under": "1.4 s",
+   "Calls to main": 600,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "random_errors",
+   "Policy": "timeout",
+   "Answered": "82.3%",
+   "95% of users waited under": "1.4 s",
+   "Calls to main": 600,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "random_errors",
+   "Policy": "instant_retries",
+   "Answered": "99.8%",
+   "95% of users waited under": "1.5 s",
+   "Calls to main": 725,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "random_errors",
+   "Policy": "backoff",
+   "Answered": "99.8%",
+   "95% of users waited under": "1.8 s",
+   "Calls to main": 726,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "random_errors",
+   "Policy": "backoff_breaker",
+   "Answered": "99.8%",
+   "95% of users waited under": "1.8 s",
+   "Calls to main": 726,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "random_errors",
+   "Policy": "all_with_fallback",
+   "Answered": "100.0%",
+   "95% of users waited under": "1.7 s",
+   "Calls to main": 697,
+   "Calls to backup": 24
+  },
+  {
+   "Trouble": "outage",
+   "Policy": "no_protection",
+   "Answered": "50.0%",
+   "95% of users waited under": "1.4 s",
+   "Calls to main": 600,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "outage",
+   "Policy": "timeout",
+   "Answered": "50.0%",
+   "95% of users waited under": "1.4 s",
+   "Calls to main": 600,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "outage",
+   "Policy": "instant_retries",
+   "Answered": "50.5%",
+   "95% of users waited under": "1.4 s",
+   "Calls to main": 1497,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "outage",
+   "Policy": "backoff",
+   "Answered": "52.0%",
+   "95% of users waited under": "3.4 s",
+   "Calls to main": 1490,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "outage",
+   "Policy": "backoff_breaker",
+   "Answered": "48.0%",
+   "95% of users waited under": "1.4 s",
+   "Calls to main": 303,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "outage",
+   "Policy": "all_with_fallback",
+   "Answered": "100.0%",
+   "95% of users waited under": "1.5 s",
+   "Calls to main": 303,
+   "Calls to backup": 315
+  },
+  {
+   "Trouble": "hanging",
+   "Policy": "no_protection",
+   "Answered": "50.0%",
+   "95% of users waited under": "30.0 s",
+   "Calls to main": 600,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "hanging",
+   "Policy": "timeout",
+   "Answered": "50.0%",
+   "95% of users waited under": "5.0 s",
+   "Calls to main": 600,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "hanging",
+   "Policy": "instant_retries",
+   "Answered": "62.5%",
+   "95% of users waited under": "20.0 s",
+   "Calls to main": 1425,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "hanging",
+   "Policy": "backoff",
+   "Answered": "64.2%",
+   "95% of users waited under": "22.6 s",
+   "Calls to main": 1419,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "hanging",
+   "Policy": "backoff_breaker",
+   "Answered": "36.3%",
+   "95% of users waited under": "5.0 s",
+   "Calls to main": 253,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "hanging",
+   "Policy": "all_with_fallback",
+   "Answered": "100.0%",
+   "95% of users waited under": "5.8 s",
+   "Calls to main": 253,
+   "Calls to backup": 382
+  },
+  {
+   "Trouble": "rate_limited",
+   "Policy": "no_protection",
+   "Answered": "79.8%",
+   "95% of users waited under": "1.4 s",
+   "Calls to main": 600,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "rate_limited",
+   "Policy": "timeout",
+   "Answered": "79.8%",
+   "95% of users waited under": "1.4 s",
+   "Calls to main": 600,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "rate_limited",
+   "Policy": "instant_retries",
+   "Answered": "79.8%",
+   "95% of users waited under": "1.4 s",
+   "Calls to main": 963,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "rate_limited",
+   "Policy": "backoff",
+   "Answered": "81.0%",
+   "95% of users waited under": "3.5 s",
+   "Calls to main": 1330,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "rate_limited",
+   "Policy": "backoff_breaker",
+   "Answered": "27.0%",
+   "95% of users waited under": "1.4 s",
+   "Calls to main": 196,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "rate_limited",
+   "Policy": "all_with_fallback",
+   "Answered": "100.0%",
+   "95% of users waited under": "1.5 s",
+   "Calls to main": 196,
+   "Calls to backup": 438
+  },
+  {
+   "Trouble": "bad_requests",
+   "Policy": "no_protection",
+   "Answered": "90.0%",
+   "95% of users waited under": "1.5 s",
+   "Calls to main": 600,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "bad_requests",
+   "Policy": "timeout",
+   "Answered": "90.0%",
+   "95% of users waited under": "1.5 s",
+   "Calls to main": 600,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "bad_requests",
+   "Policy": "instant_retries",
+   "Answered": "90.0%",
+   "95% of users waited under": "1.5 s",
+   "Calls to main": 600,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "bad_requests",
+   "Policy": "backoff",
+   "Answered": "90.0%",
+   "95% of users waited under": "1.5 s",
+   "Calls to main": 600,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "bad_requests",
+   "Policy": "backoff_breaker",
+   "Answered": "90.0%",
+   "95% of users waited under": "1.5 s",
+   "Calls to main": 600,
+   "Calls to backup": 0
+  },
+  {
+   "Trouble": "bad_requests",
+   "Policy": "all_with_fallback",
+   "Answered": "90.0%",
+   "95% of users waited under": "1.5 s",
+   "Calls to main": 600,
+   "Calls to backup": 0
+  }
+ ]
+}
