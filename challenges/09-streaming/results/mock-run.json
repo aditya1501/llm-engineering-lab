@@ -1,0 +1,110 @@
+{
+ "run": {
+  "mode": "mock",
+  "commit": "18f49d5",
+  "python": "3.12.3",
+  "timestamp": "2027-01-01T18:50:03+00:00"
+ },
+ "results": [
+  {
+   "Scenario": "fast_client",
+   "Relay": "naive",
+   "Tokens produced": 200,
+   "Tokens received": 200,
+   "Wasted": 0,
+   "Largest buffer": 1,
+   "How it ended for the client": "ended without a status",
+   "Seconds until it ended": 4.0
+  },
+  {
+   "Scenario": "fast_client",
+   "Relay": "guarded",
+   "Tokens produced": 200,
+   "Tokens received": 200,
+   "Wasted": 0,
+   "Largest buffer": 1,
+   "How it ended for the client": "done",
+   "Seconds until it ended": 4.0
+  },
+  {
+   "Scenario": "slow_client",
+   "Relay": "naive",
+   "Tokens produced": 200,
+   "Tokens received": 200,
+   "Wasted": 0,
+   "Largest buffer": 160,
+   "How it ended for the client": "ended without a status",
+   "Seconds until it ended": 20.0
+  },
+  {
+   "Scenario": "slow_client",
+   "Relay": "guarded",
+   "Tokens produced": 200,
+   "Tokens received": 200,
+   "Wasted": 0,
+   "Largest buffer": 16,
+   "How it ended for the client": "done",
+   "Seconds until it ended": 20.0
+  },
+  {
+   "Scenario": "client_leaves",
+   "Relay": "naive",
+   "Tokens produced": 1000,
+   "Tokens received": 20,
+   "Wasted": 980,
+   "Largest buffer": 980,
+   "How it ended for the client": "client left",
+   "Seconds until it ended": 0.4
+  },
+  {
+   "Scenario": "client_leaves",
+   "Relay": "guarded",
+   "Tokens produced": 20,
+   "Tokens received": 20,
+   "Wasted": 0,
+   "Largest buffer": 1,
+   "How it ended for the client": "client left",
+   "Seconds until it ended": 0.4
+  },
+  {
+   "Scenario": "model_fails",
+   "Relay": "naive",
+   "Tokens produced": 50,
+   "Tokens received": 50,
+   "Wasted": 0,
+   "Largest buffer": 1,
+   "How it ended for the client": "ended without a status",
+   "Seconds until it ended": 1.0
+  },
+  {
+   "Scenario": "model_fails",
+   "Relay": "guarded",
+   "Tokens produced": 50,
+   "Tokens received": 50,
+   "Wasted": 0,
+   "Largest buffer": 1,
+   "How it ended for the client": "error",
+   "Seconds until it ended": 1.0
+  },
+  {
+   "Scenario": "model_stalls",
+   "Relay": "naive",
+   "Tokens produced": 50,
+   "Tokens received": 50,
+   "Wasted": 0,
+   "Largest buffer": 1,
+   "How it ended for the client": "user gave up waiting",
+   "Seconds until it ended": 61.0
+  },
+  {
+   "Scenario": "model_stalls",
+   "Relay": "guarded",
+   "Tokens produced": 50,
+   "Tokens received": 50,
+   "Wasted": 0,
+   "Largest buffer": 1,
+   "How it ended for the client": "error",
+   "Seconds until it ended": 11.0
+  }
+ ]
+}
