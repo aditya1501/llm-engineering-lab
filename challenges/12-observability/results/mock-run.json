@@ -1,0 +1,178 @@
+{
+ "run": {
+  "mode": "mock",
+  "commit": "18f49d5",
+  "python": "3.12.3",
+  "timestamp": "2027-01-01T18:50:18+00:00"
+ },
+ "results": [
+  {
+   "Incident": "healthy",
+   "Monitoring": "errors_only",
+   "Noticed": null,
+   "Requests until the alert (median)": null,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "healthy",
+   "Monitoring": "errors_latency_tokens",
+   "Noticed": null,
+   "Requests until the alert (median)": null,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "healthy",
+   "Monitoring": "plus_quality_5%",
+   "Noticed": null,
+   "Requests until the alert (median)": null,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "healthy",
+   "Monitoring": "plus_quality_20%",
+   "Noticed": null,
+   "Requests until the alert (median)": null,
+   "False alarms": "1/20"
+  },
+  {
+   "Incident": "provider_errors",
+   "Monitoring": "errors_only",
+   "Noticed": "20/20",
+   "Requests until the alert (median)": 24,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "provider_errors",
+   "Monitoring": "errors_latency_tokens",
+   "Noticed": "20/20",
+   "Requests until the alert (median)": 24,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "provider_errors",
+   "Monitoring": "plus_quality_5%",
+   "Noticed": "20/20",
+   "Requests until the alert (median)": 24,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "provider_errors",
+   "Monitoring": "plus_quality_20%",
+   "Noticed": "20/20",
+   "Requests until the alert (median)": 24,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "slow_model",
+   "Monitoring": "errors_only",
+   "Noticed": "0/20",
+   "Requests until the alert (median)": null,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "slow_model",
+   "Monitoring": "errors_latency_tokens",
+   "Noticed": "20/20",
+   "Requests until the alert (median)": 46,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "slow_model",
+   "Monitoring": "plus_quality_5%",
+   "Noticed": "20/20",
+   "Requests until the alert (median)": 46,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "slow_model",
+   "Monitoring": "plus_quality_20%",
+   "Noticed": "20/20",
+   "Requests until the alert (median)": 46,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "prompt_growth",
+   "Monitoring": "errors_only",
+   "Noticed": "0/20",
+   "Requests until the alert (median)": null,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "prompt_growth",
+   "Monitoring": "errors_latency_tokens",
+   "Noticed": "20/20",
+   "Requests until the alert (median)": 38,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "prompt_growth",
+   "Monitoring": "plus_quality_5%",
+   "Noticed": "20/20",
+   "Requests until the alert (median)": 38,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "prompt_growth",
+   "Monitoring": "plus_quality_20%",
+   "Noticed": "20/20",
+   "Requests until the alert (median)": 38,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "stale_index",
+   "Monitoring": "errors_only",
+   "Noticed": "0/20",
+   "Requests until the alert (median)": null,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "stale_index",
+   "Monitoring": "errors_latency_tokens",
+   "Noticed": "0/20",
+   "Requests until the alert (median)": null,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "stale_index",
+   "Monitoring": "plus_quality_5%",
+   "Noticed": "20/20",
+   "Requests until the alert (median)": 458,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "stale_index",
+   "Monitoring": "plus_quality_20%",
+   "Noticed": "20/20",
+   "Requests until the alert (median)": 123,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "slow_decline",
+   "Monitoring": "errors_only",
+   "Noticed": "0/20",
+   "Requests until the alert (median)": null,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "slow_decline",
+   "Monitoring": "errors_latency_tokens",
+   "Noticed": "0/20",
+   "Requests until the alert (median)": null,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "slow_decline",
+   "Monitoring": "plus_quality_5%",
+   "Noticed": "8/20",
+   "Requests until the alert (median)": 805,
+   "False alarms": "0/20"
+  },
+  {
+   "Incident": "slow_decline",
+   "Monitoring": "plus_quality_20%",
+   "Noticed": "20/20",
+   "Requests until the alert (median)": 611,
+   "False alarms": "0/20"
+  }
+ ]
+}

@@ -30,11 +30,12 @@ costopt = "challenges/08-cost-optimization/implementation/costopt"
 streaming = "challenges/09-streaming/implementation/streaming"
 multiagent = "challenges/10-multi-agent/implementation/multiagent"
 resilience = "challenges/11-fault-tolerance/implementation/resilience"
+observe = "challenges/12-observability/implementation/observe"
 
 [tool.setuptools]
 packages = [
     "llm_lab", "llm_lab.providers", "halludetect", "halludetect.detectors",
-    "codeeval", "ragsearch", "chunking", "injection", "semcache", "ratelimit", "costopt", "streaming", "multiagent", "resilience",
+    "codeeval", "ragsearch", "chunking", "injection", "semcache", "ratelimit", "costopt", "streaming", "multiagent", "resilience", "observe",
 ]
 
 [tool.pytest.ini_options]
@@ -52,6 +53,7 @@ pythonpath = [
     "challenges/09-streaming/implementation",
     "challenges/10-multi-agent/implementation",
     "challenges/11-fault-tolerance/implementation",
+    "challenges/12-observability/implementation",
 ]
 addopts = "-q"
 
@@ -64,4 +66,4 @@ select = ["E", "F", "I", "B", "UP"]
 ignore = ["E501", "B905"]  # long strings in the hand-written dataset; formatting is not the point here
 
 [tool.ruff.lint.isort]
-known-first-party = ["llm_lab", "halludetect", "codeeval", "ragsearch", "chunking", "injection", "semcache", "ratelimit", "costopt", "streaming", "multiagent", "resilience"]
+known-first-party = ["llm_lab", "halludetect", "codeeval", "ragsearch", "chunking", "injection", "semcache", "ratelimit", "costopt", "streaming", "multiagent", "resilience", "observe"]
