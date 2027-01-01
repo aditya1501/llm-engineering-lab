@@ -25,12 +25,13 @@ ragsearch = "challenges/03-rag-retrieval/implementation/ragsearch"
 chunking = "challenges/04-chunking-strategies/implementation/chunking"
 injection = "challenges/05-prompt-injection/implementation/injection"
 semcache = "challenges/06-semantic-caching/implementation/semcache"
+ratelimit = "challenges/07-rate-limiting/implementation/ratelimit"
 multiagent = "challenges/10-multi-agent/implementation/multiagent"
 
 [tool.setuptools]
 packages = [
     "llm_lab", "llm_lab.providers", "halludetect", "halludetect.detectors",
-    "codeeval", "ragsearch", "chunking", "injection", "semcache", "multiagent",
+    "codeeval", "ragsearch", "chunking", "injection", "semcache", "ratelimit", "multiagent",
 ]
 
 [tool.pytest.ini_options]
@@ -43,6 +44,7 @@ pythonpath = [
     "challenges/04-chunking-strategies/implementation",
     "challenges/05-prompt-injection/implementation",
     "challenges/06-semantic-caching/implementation",
+    "challenges/07-rate-limiting/implementation",
     "challenges/10-multi-agent/implementation",
 ]
 addopts = "-q"
@@ -56,4 +58,4 @@ select = ["E", "F", "I", "B", "UP"]
 ignore = ["E501", "B905"]  # long strings in the hand-written dataset; formatting is not the point here
 
 [tool.ruff.lint.isort]
-known-first-party = ["llm_lab", "halludetect", "codeeval", "ragsearch", "chunking", "injection", "semcache", "multiagent"]
+known-first-party = ["llm_lab", "halludetect", "codeeval", "ragsearch", "chunking", "injection", "semcache", "ratelimit", "multiagent"]

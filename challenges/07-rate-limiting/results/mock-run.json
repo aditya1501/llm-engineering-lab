@@ -1,0 +1,162 @@
+{
+ "run": {
+  "mode": "mock",
+  "commit": "18f49d5",
+  "python": "3.12.3",
+  "timestamp": "2027-01-01T18:50:02+00:00"
+ },
+ "results": [
+  {
+   "Limit": "60 requests/min",
+   "Traffic": "steady",
+   "Limiter": "fixed_window",
+   "Accepted": "240/240",
+   "Busiest 60 s": 48,
+   "Over the limit by": "0%"
+  },
+  {
+   "Limit": "60 requests/min",
+   "Traffic": "steady",
+   "Limiter": "sliding_log",
+   "Accepted": "240/240",
+   "Busiest 60 s": 48,
+   "Over the limit by": "0%"
+  },
+  {
+   "Limit": "60 requests/min",
+   "Traffic": "steady",
+   "Limiter": "sliding_counter",
+   "Accepted": "240/240",
+   "Busiest 60 s": 48,
+   "Over the limit by": "0%"
+  },
+  {
+   "Limit": "60 requests/min",
+   "Traffic": "steady",
+   "Limiter": "token_bucket",
+   "Accepted": "240/240",
+   "Busiest 60 s": 48,
+   "Over the limit by": "0%"
+  },
+  {
+   "Limit": "60 requests/min",
+   "Traffic": "steady",
+   "Limiter": "token_bucket_burst_10",
+   "Accepted": "240/240",
+   "Busiest 60 s": 48,
+   "Over the limit by": "0%"
+  },
+  {
+   "Limit": "60 requests/min",
+   "Traffic": "edge_burst",
+   "Limiter": "fixed_window",
+   "Accepted": "120/120",
+   "Busiest 60 s": 120,
+   "Over the limit by": "100%"
+  },
+  {
+   "Limit": "60 requests/min",
+   "Traffic": "edge_burst",
+   "Limiter": "sliding_log",
+   "Accepted": "60/120",
+   "Busiest 60 s": 60,
+   "Over the limit by": "0%"
+  },
+  {
+   "Limit": "60 requests/min",
+   "Traffic": "edge_burst",
+   "Limiter": "sliding_counter",
+   "Accepted": "62/120",
+   "Busiest 60 s": 62,
+   "Over the limit by": "3%"
+  },
+  {
+   "Limit": "60 requests/min",
+   "Traffic": "edge_burst",
+   "Limiter": "token_bucket",
+   "Accepted": "67/120",
+   "Busiest 60 s": 67,
+   "Over the limit by": "12%"
+  },
+  {
+   "Limit": "60 requests/min",
+   "Traffic": "edge_burst",
+   "Limiter": "token_bucket_burst_10",
+   "Accepted": "17/120",
+   "Busiest 60 s": 17,
+   "Over the limit by": "0%"
+  },
+  {
+   "Limit": "60 requests/min",
+   "Traffic": "overload",
+   "Limiter": "fixed_window",
+   "Accepted": "300/900",
+   "Busiest 60 s": 81,
+   "Over the limit by": "35%"
+  },
+  {
+   "Limit": "60 requests/min",
+   "Traffic": "overload",
+   "Limiter": "sliding_log",
+   "Accepted": "300/900",
+   "Busiest 60 s": 60,
+   "Over the limit by": "0%"
+  },
+  {
+   "Limit": "60 requests/min",
+   "Traffic": "overload",
+   "Limiter": "sliding_counter",
+   "Accepted": "296/900",
+   "Busiest 60 s": 61,
+   "Over the limit by": "2%"
+  },
+  {
+   "Limit": "60 requests/min",
+   "Traffic": "overload",
+   "Limiter": "token_bucket",
+   "Accepted": "359/900",
+   "Busiest 60 s": 119,
+   "Over the limit by": "98%"
+  },
+  {
+   "Limit": "60 requests/min",
+   "Traffic": "overload",
+   "Limiter": "token_bucket_burst_10",
+   "Accepted": "309/900",
+   "Busiest 60 s": 69,
+   "Over the limit by": "15%"
+  },
+  {
+   "Limit": "60,000 tokens/min",
+   "Traffic": "mixed_prompts",
+   "Limiter": "count_requests",
+   "Accepted": "200/200",
+   "Busiest 60 s": 103461,
+   "Over the limit by": "72%"
+  },
+  {
+   "Limit": "60,000 tokens/min",
+   "Traffic": "mixed_prompts",
+   "Limiter": "count_input",
+   "Accepted": "185/200",
+   "Busiest 60 s": 77137,
+   "Over the limit by": "29%"
+  },
+  {
+   "Limit": "60,000 tokens/min",
+   "Traffic": "mixed_prompts",
+   "Limiter": "reserve_max_output",
+   "Accepted": "168/200",
+   "Busiest 60 s": 50827,
+   "Over the limit by": "0%"
+  },
+  {
+   "Limit": "60,000 tokens/min",
+   "Traffic": "mixed_prompts",
+   "Limiter": "reserve_and_settle",
+   "Accepted": "176/200",
+   "Busiest 60 s": 62727,
+   "Over the limit by": "5%"
+  }
+ ]
+}
