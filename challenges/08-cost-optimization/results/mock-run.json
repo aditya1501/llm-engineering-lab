@@ -1,0 +1,82 @@
+{
+ "run": {
+  "mode": "mock",
+  "commit": "18f49d5",
+  "python": "3.12.3",
+  "timestamp": "2027-01-01T18:50:02+00:00"
+ },
+ "results": [
+  {
+   "Plan": "always_large",
+   "Correct": "90/90",
+   "Confidently wrong": 0,
+   "Unsure": 0,
+   "Cost vs always_large": "100.0%",
+   "Large calls": 90,
+   "Small calls": 0
+  },
+  {
+   "Plan": "always_small",
+   "Correct": "41/90",
+   "Confidently wrong": 34,
+   "Unsure": 15,
+   "Cost vs always_large": "10.0%",
+   "Large calls": 0,
+   "Small calls": 90
+  },
+  {
+   "Plan": "rules",
+   "Correct": "85/90",
+   "Confidently wrong": 5,
+   "Unsure": 0,
+   "Cost vs always_large": "54.8%",
+   "Large calls": 44,
+   "Small calls": 46
+  },
+  {
+   "Plan": "cascade",
+   "Correct": "56/90",
+   "Confidently wrong": 34,
+   "Unsure": 0,
+   "Cost vs always_large": "27.2%",
+   "Large calls": 15,
+   "Small calls": 90
+  },
+  {
+   "Plan": "large_short_prompt",
+   "Correct": "90/90",
+   "Confidently wrong": 0,
+   "Unsure": 0,
+   "Cost vs always_large": "35.8%",
+   "Large calls": 90,
+   "Small calls": 0
+  },
+  {
+   "Plan": "large_very_short_prompt",
+   "Correct": "30/90",
+   "Confidently wrong": 0,
+   "Unsure": 60,
+   "Cost vs always_large": "30.0%",
+   "Large calls": 90,
+   "Small calls": 0
+  },
+  {
+   "Plan": "large_cache",
+   "Correct": "90/90",
+   "Confidently wrong": 0,
+   "Unsure": 0,
+   "Cost vs always_large": "65.6%",
+   "Large calls": 59,
+   "Small calls": 0
+  },
+  {
+   "Plan": "rules_short_prompt_cache",
+   "Correct": "85/90",
+   "Confidently wrong": 5,
+   "Unsure": 0,
+   "Cost vs always_large": "13.6%",
+   "Large calls": 29,
+   "Small calls": 30
+  }
+ ]
+}

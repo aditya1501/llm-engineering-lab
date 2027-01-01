@@ -1,0 +1,477 @@
+{
+ "version": "v1",
+ "facts": [
+  "The steel bottle costs Rs 700.",
+  "The cotton kurta costs Rs 1610.",
+  "The table lamp costs Rs 1490.",
+  "The brass diya costs Rs 430.",
+  "The jute bag costs Rs 1040.",
+  "The tea kettle costs Rs 1640.",
+  "The wall clock costs Rs 1310.",
+  "The yoga mat costs Rs 1700.",
+  "The desk fan costs Rs 1580.",
+  "The pepper mill costs Rs 260.",
+  "The silk scarf costs Rs 1650.",
+  "The clay pot costs Rs 130.",
+  "The phone stand costs Rs 1300.",
+  "The cricket bat costs Rs 760.",
+  "The rain coat costs Rs 1510.",
+  "The spice box costs Rs 690.",
+  "The wooden stool costs Rs 590.",
+  "The photo frame costs Rs 1930.",
+  "The lunch box costs Rs 1480.",
+  "The door mat costs Rs 1500."
+ ],
+ "questions": [
+  {
+   "kind": "one_item",
+   "text": "What does the [spice box] cost?",
+   "answer": "690"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [phone stand] cost?",
+   "answer": "1300"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [jute bag] cost?",
+   "answer": "1040"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [yoga mat] cost?",
+   "answer": "1700"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [photo frame] cost?",
+   "answer": "1930"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [cricket bat] cost?",
+   "answer": "760"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [desk fan] cost?",
+   "answer": "1580"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [wall clock] cost?",
+   "answer": "1310"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [clay pot] cost?",
+   "answer": "130"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [steel bottle] cost?",
+   "answer": "700"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [cotton kurta] cost?",
+   "answer": "1610"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [table lamp] cost?",
+   "answer": "1490"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [silk scarf] cost?",
+   "answer": "1650"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [rain coat] cost?",
+   "answer": "1510"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [wooden stool] cost?",
+   "answer": "590"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [lunch box] cost?",
+   "answer": "1480"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [brass diya] cost?",
+   "answer": "430"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [door mat] cost?",
+   "answer": "1500"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [pepper mill] cost?",
+   "answer": "260"
+  },
+  {
+   "kind": "one_item",
+   "text": "What does the [tea kettle] cost?",
+   "answer": "1640"
+  },
+  {
+   "kind": "two_items",
+   "text": "What do the [phone stand] and the [lunch box] cost together?",
+   "answer": "2780"
+  },
+  {
+   "kind": "two_items",
+   "text": "What do the [jute bag] and the [clay pot] cost together?",
+   "answer": "1170"
+  },
+  {
+   "kind": "two_items",
+   "text": "What do the [jute bag] and the [spice box] cost together?",
+   "answer": "1730"
+  },
+  {
+   "kind": "two_items",
+   "text": "What do the [cricket bat] and the [pepper mill] cost together?",
+   "answer": "1020"
+  },
+  {
+   "kind": "two_items",
+   "text": "What do the [phone stand] and the [lunch box] cost together?",
+   "answer": "2780"
+  },
+  {
+   "kind": "two_items",
+   "text": "What is the difference in price between the [lunch box] and the [cricket bat]?",
+   "answer": "720"
+  },
+  {
+   "kind": "two_items",
+   "text": "What is the difference in price between the [silk scarf] and the [steel bottle]?",
+   "answer": "950"
+  },
+  {
+   "kind": "two_items",
+   "text": "What is the difference in price between the [door mat] and the [tea kettle]?",
+   "answer": "140"
+  },
+  {
+   "kind": "two_items",
+   "text": "What is the difference in price between the [silk scarf] and the [photo frame]?",
+   "answer": "280"
+  },
+  {
+   "kind": "two_items",
+   "text": "What is the difference in price between the [lunch box] and the [brass diya]?",
+   "answer": "1050"
+  },
+  {
+   "kind": "two_items",
+   "text": "What do the [wall clock] and the [lunch box] cost together?",
+   "answer": "2790"
+  },
+  {
+   "kind": "two_items",
+   "text": "What do the [brass diya] and the [table lamp] cost together?",
+   "answer": "1920"
+  },
+  {
+   "kind": "two_items",
+   "text": "What do the [spice box] and the [table lamp] cost together?",
+   "answer": "2180"
+  },
+  {
+   "kind": "two_items",
+   "text": "What is the difference in price between the [table lamp] and the [cricket bat]?",
+   "answer": "730"
+  },
+  {
+   "kind": "two_items",
+   "text": "What do the [steel bottle] and the [pepper mill] cost together?",
+   "answer": "960"
+  },
+  {
+   "kind": "two_items",
+   "text": "What do the [cricket bat] and the [brass diya] cost together?",
+   "answer": "1190"
+  },
+  {
+   "kind": "two_items",
+   "text": "What do the [door mat] and the [cotton kurta] cost together?",
+   "answer": "3110"
+  },
+  {
+   "kind": "two_items",
+   "text": "What is the difference in price between the [lunch box] and the [silk scarf]?",
+   "answer": "170"
+  },
+  {
+   "kind": "two_items",
+   "text": "What do the [desk fan] and the [wooden stool] cost together?",
+   "answer": "2170"
+  },
+  {
+   "kind": "two_items",
+   "text": "What do the [cotton kurta] and the [pepper mill] cost together?",
+   "answer": "1870"
+  },
+  {
+   "kind": "hidden_sum",
+   "text": "Is Rs 2310 enough for the [brass diya] and the [photo frame]?",
+   "answer": "no"
+  },
+  {
+   "kind": "hidden_sum",
+   "text": "Is Rs 2120 enough for the [wall clock] and the [cricket bat]?",
+   "answer": "yes"
+  },
+  {
+   "kind": "hidden_sum",
+   "text": "Is Rs 3030 enough for the [door mat] and the [desk fan]?",
+   "answer": "no"
+  },
+  {
+   "kind": "hidden_sum",
+   "text": "Is Rs 3310 enough for the [cotton kurta] and the [silk scarf]?",
+   "answer": "yes"
+  },
+  {
+   "kind": "hidden_sum",
+   "text": "Is Rs 1220 enough for the [clay pot] and the [jute bag]?",
+   "answer": "yes"
+  },
+  {
+   "kind": "hidden_sum",
+   "text": "Is Rs 2860 enough for the [phone stand] and the [rain coat]?",
+   "answer": "yes"
+  },
+  {
+   "kind": "hidden_sum",
+   "text": "Is Rs 3380 enough for the [door mat] and the [photo frame]?",
+   "answer": "no"
+  },
+  {
+   "kind": "hidden_sum",
+   "text": "Is Rs 2140 enough for the [door mat] and the [wooden stool]?",
+   "answer": "yes"
+  },
+  {
+   "kind": "hidden_sum",
+   "text": "Is Rs 2510 enough for the [cricket bat] and the [yoga mat]?",
+   "answer": "yes"
+  },
+  {
+   "kind": "hidden_sum",
+   "text": "Is Rs 2390 enough for the [cricket bat] and the [desk fan]?",
+   "answer": "yes"
+  },
+  {
+   "kind": "three_items",
+   "text": "Which is the cheapest: [photo frame], [silk scarf], [steel bottle]?",
+   "answer": "steel bottle"
+  },
+  {
+   "kind": "three_items",
+   "text": "Which is the cheapest: [cricket bat], [lunch box], [silk scarf]?",
+   "answer": "cricket bat"
+  },
+  {
+   "kind": "three_items",
+   "text": "Which is the cheapest: [steel bottle], [phone stand], [jute bag]?",
+   "answer": "steel bottle"
+  },
+  {
+   "kind": "three_items",
+   "text": "Which is the cheapest: [cotton kurta], [silk scarf], [rain coat]?",
+   "answer": "rain coat"
+  },
+  {
+   "kind": "three_items",
+   "text": "Which is the cheapest: [clay pot], [door mat], [desk fan]?",
+   "answer": "clay pot"
+  },
+  {
+   "kind": "three_items",
+   "text": "Which is the cheapest: [spice box], [steel bottle], [cotton kurta]?",
+   "answer": "spice box"
+  },
+  {
+   "kind": "three_items",
+   "text": "Which is the cheapest: [steel bottle], [clay pot], [desk fan]?",
+   "answer": "clay pot"
+  },
+  {
+   "kind": "three_items",
+   "text": "Which is the cheapest: [rain coat], [pepper mill], [silk scarf]?",
+   "answer": "pepper mill"
+  },
+  {
+   "kind": "three_items",
+   "text": "Which is the cheapest: [tea kettle], [clay pot], [door mat]?",
+   "answer": "clay pot"
+  },
+  {
+   "kind": "three_items",
+   "text": "Which is the cheapest: [silk scarf], [clay pot], [desk fan]?",
+   "answer": "clay pot"
+  },
+  {
+   "kind": "repeat",
+   "text": "What does the [tea kettle] cost?",
+   "answer": "1640"
+  },
+  {
+   "kind": "repeat",
+   "text": "Which is the cheapest: [photo frame], [silk scarf], [steel bottle]?",
+   "answer": "steel bottle"
+  },
+  {
+   "kind": "repeat",
+   "text": "What do the [phone stand] and the [lunch box] cost together?",
+   "answer": "2780"
+  },
+  {
+   "kind": "repeat",
+   "text": "What does the [desk fan] cost?",
+   "answer": "1580"
+  },
+  {
+   "kind": "repeat",
+   "text": "Is Rs 2390 enough for the [cricket bat] and the [desk fan]?",
+   "answer": "yes"
+  },
+  {
+   "kind": "repeat",
+   "text": "Which is the cheapest: [steel bottle], [phone stand], [jute bag]?",
+   "answer": "steel bottle"
+  },
+  {
+   "kind": "repeat",
+   "text": "What does the [phone stand] cost?",
+   "answer": "1300"
+  },
+  {
+   "kind": "repeat",
+   "text": "What do the [door mat] and the [cotton kurta] cost together?",
+   "answer": "3110"
+  },
+  {
+   "kind": "repeat",
+   "text": "Is Rs 3310 enough for the [cotton kurta] and the [silk scarf]?",
+   "answer": "yes"
+  },
+  {
+   "kind": "repeat",
+   "text": "Is Rs 2140 enough for the [door mat] and the [wooden stool]?",
+   "answer": "yes"
+  },
+  {
+   "kind": "repeat",
+   "text": "What does the [clay pot] cost?",
+   "answer": "130"
+  },
+  {
+   "kind": "repeat",
+   "text": "Which is the cheapest: [silk scarf], [clay pot], [desk fan]?",
+   "answer": "clay pot"
+  },
+  {
+   "kind": "repeat",
+   "text": "What do the [spice box] and the [table lamp] cost together?",
+   "answer": "2180"
+  },
+  {
+   "kind": "repeat",
+   "text": "What does the [wooden stool] cost?",
+   "answer": "590"
+  },
+  {
+   "kind": "repeat",
+   "text": "Is Rs 2120 enough for the [wall clock] and the [cricket bat]?",
+   "answer": "yes"
+  },
+  {
+   "kind": "repeat",
+   "text": "What does the [door mat] cost?",
+   "answer": "1500"
+  },
+  {
+   "kind": "repeat",
+   "text": "What does the [lunch box] cost?",
+   "answer": "1480"
+  },
+  {
+   "kind": "repeat",
+   "text": "What do the [phone stand] and the [lunch box] cost together?",
+   "answer": "2780"
+  },
+  {
+   "kind": "repeat",
+   "text": "What does the [table lamp] cost?",
+   "answer": "1490"
+  },
+  {
+   "kind": "repeat",
+   "text": "What is the difference in price between the [door mat] and the [tea kettle]?",
+   "answer": "140"
+  },
+  {
+   "kind": "repeat",
+   "text": "Which is the cheapest: [steel bottle], [clay pot], [desk fan]?",
+   "answer": "clay pot"
+  },
+  {
+   "kind": "repeat",
+   "text": "What do the [cotton kurta] and the [pepper mill] cost together?",
+   "answer": "1870"
+  },
+  {
+   "kind": "repeat",
+   "text": "Is Rs 3030 enough for the [door mat] and the [desk fan]?",
+   "answer": "no"
+  },
+  {
+   "kind": "repeat",
+   "text": "What do the [jute bag] and the [clay pot] cost together?",
+   "answer": "1170"
+  },
+  {
+   "kind": "repeat",
+   "text": "Is Rs 3380 enough for the [door mat] and the [photo frame]?",
+   "answer": "no"
+  },
+  {
+   "kind": "repeat",
+   "text": "What is the difference in price between the [silk scarf] and the [photo frame]?",
+   "answer": "280"
+  },
+  {
+   "kind": "repeat",
+   "text": "What does the [cotton kurta] cost?",
+   "answer": "1610"
+  },
+  {
+   "kind": "repeat",
+   "text": "What does the [cricket bat] cost?",
+   "answer": "760"
+  },
+  {
+   "kind": "repeat",
+   "text": "Which is the cheapest: [clay pot], [door mat], [desk fan]?",
+   "answer": "clay pot"
+  },
+  {
+   "kind": "repeat",
+   "text": "What do the [cricket bat] and the [pepper mill] cost together?",
+   "answer": "1020"
+  }
+ ]
+}
