@@ -1,0 +1,151 @@
+{
+ "run": {
+  "embedder": "hashing",
+  "mode": "mock",
+  "commit": "18f49d5",
+  "python": "3.12.3",
+  "timestamp": "2027-01-01T18:50:01+00:00"
+ },
+ "results": [
+  {
+   "Questions": "all",
+   "Retriever": "keyword",
+   "Right passage first": "19/40",
+   "Right passage in top 3": "24/40",
+   "MRR": 0.54
+  },
+  {
+   "Questions": "all",
+   "Retriever": "dense",
+   "Right passage first": "30/40",
+   "Right passage in top 3": "33/40",
+   "MRR": 0.798
+  },
+  {
+   "Questions": "all",
+   "Retriever": "hybrid",
+   "Right passage first": "29/40",
+   "Right passage in top 3": "34/40",
+   "MRR": 0.783
+  },
+  {
+   "Questions": "all",
+   "Retriever": "hybrid_rerank",
+   "Right passage first": "32/40",
+   "Right passage in top 3": "36/40",
+   "MRR": 0.842
+  },
+  {
+   "Questions": "exact",
+   "Retriever": "keyword",
+   "Right passage first": "9/10",
+   "Right passage in top 3": "10/10",
+   "MRR": 0.95
+  },
+  {
+   "Questions": "exact",
+   "Retriever": "dense",
+   "Right passage first": "9/10",
+   "Right passage in top 3": "10/10",
+   "MRR": 0.95
+  },
+  {
+   "Questions": "exact",
+   "Retriever": "hybrid",
+   "Right passage first": "10/10",
+   "Right passage in top 3": "10/10",
+   "MRR": 1.0
+  },
+  {
+   "Questions": "exact",
+   "Retriever": "hybrid_rerank",
+   "Right passage first": "10/10",
+   "Right passage in top 3": "10/10",
+   "MRR": 1.0
+  },
+  {
+   "Questions": "paraphrase",
+   "Retriever": "keyword",
+   "Right passage first": "1/10",
+   "Right passage in top 3": "2/10",
+   "MRR": 0.133
+  },
+  {
+   "Questions": "paraphrase",
+   "Retriever": "dense",
+   "Right passage first": "2/10",
+   "Right passage in top 3": "3/10",
+   "MRR": 0.292
+  },
+  {
+   "Questions": "paraphrase",
+   "Retriever": "hybrid",
+   "Right passage first": "2/10",
+   "Right passage in top 3": "4/10",
+   "MRR": 0.298
+  },
+  {
+   "Questions": "paraphrase",
+   "Retriever": "hybrid_rerank",
+   "Right passage first": "3/10",
+   "Right passage in top 3": "6/10",
+   "MRR": 0.433
+  },
+  {
+   "Questions": "typo",
+   "Retriever": "keyword",
+   "Right passage first": "1/10",
+   "Right passage in top 3": "2/10",
+   "MRR": 0.175
+  },
+  {
+   "Questions": "typo",
+   "Retriever": "dense",
+   "Right passage first": "9/10",
+   "Right passage in top 3": "10/10",
+   "MRR": 0.95
+  },
+  {
+   "Questions": "typo",
+   "Retriever": "hybrid",
+   "Right passage first": "8/10",
+   "Right passage in top 3": "10/10",
+   "MRR": 0.883
+  },
+  {
+   "Questions": "typo",
+   "Retriever": "hybrid_rerank",
+   "Right passage first": "10/10",
+   "Right passage in top 3": "10/10",
+   "MRR": 1.0
+  },
+  {
+   "Questions": "lookalike",
+   "Retriever": "keyword",
+   "Right passage first": "8/10",
+   "Right passage in top 3": "10/10",
+   "MRR": 0.9
+  },
+  {
+   "Questions": "lookalike",
+   "Retriever": "dense",
+   "Right passage first": "10/10",
+   "Right passage in top 3": "10/10",
+   "MRR": 1.0
+  },
+  {
+   "Questions": "lookalike",
+   "Retriever": "hybrid",
+   "Right passage first": "9/10",
+   "Right passage in top 3": "10/10",
+   "MRR": 0.95
+  },
+  {
+   "Questions": "lookalike",
+   "Retriever": "hybrid_rerank",
+   "Right passage first": "9/10",
+   "Right passage in top 3": "10/10",
+   "MRR": 0.933
+  }
+ ]
+}

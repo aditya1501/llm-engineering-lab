@@ -1,0 +1,351 @@
+{
+ "version": "v1",
+ "passages": [
+  {
+   "id": "upi-limit",
+   "text": "Verified customers can send up to Rs 1,00,000 a day by UPI."
+  },
+  {
+   "id": "upi-limit-new",
+   "text": "New customers can send up to Rs 5,000 a day by UPI during the first 24 hours after registration."
+  },
+  {
+   "id": "refund-card",
+   "text": "Refunds to a debit or credit card take 5 to 7 working days."
+  },
+  {
+   "id": "refund-wallet",
+   "text": "Refunds to the Nimbus wallet arrive within 30 minutes."
+  },
+  {
+   "id": "np-101",
+   "text": "Error NP-101 means the bank server did not respond. Wait ten minutes and try again."
+  },
+  {
+   "id": "np-110",
+   "text": "Error NP-110 means the UPI PIN was entered wrongly three times. The PIN stays locked for 24 hours."
+  },
+  {
+   "id": "np-201",
+   "text": "Error NP-201 means the merchant account is closed. Your money is returned automatically."
+  },
+  {
+   "id": "np-210",
+   "text": "Error NP-210 means the daily transfer limit was reached. The limit resets at midnight."
+  },
+  {
+   "id": "card-block",
+   "text": "To block a card, open Cards, choose the card and tap Block. It stops working immediately."
+  },
+  {
+   "id": "card-unblock",
+   "text": "To unblock a card, open Cards, tap Unblock and confirm with your UPI PIN."
+  },
+  {
+   "id": "phone-lost",
+   "text": "If your handset is stolen, call 1800-000-111 to freeze the account until you sign in on a new device."
+  },
+  {
+   "id": "mobile-change",
+   "text": "To change the registered mobile number, visit a branch with your Aadhaar and the new SIM."
+  },
+  {
+   "id": "email-change",
+   "text": "To change your email address, open Profile, tap Email and confirm the code we send."
+  },
+  {
+   "id": "kyc-docs",
+   "text": "For KYC, upload your PAN and one address proof such as Aadhaar, passport or voter ID."
+  },
+  {
+   "id": "kyc-rejected",
+   "text": "KYC is rejected when the photo is blurred or the name differs from your PAN. Upload it again."
+  },
+  {
+   "id": "account-close",
+   "text": "To close your account, empty the wallet and submit the closure form. It takes 3 working days."
+  },
+  {
+   "id": "account-reopen",
+   "text": "A closed account can be reopened within 90 days by contacting support."
+  },
+  {
+   "id": "statement",
+   "text": "Download a monthly statement from Profile, Statements. It is a password-protected PDF."
+  },
+  {
+   "id": "tax-certificate",
+   "text": "The annual interest certificate for income tax filing is available from 15 April."
+  },
+  {
+   "id": "gold-buy",
+   "text": "Digital gold purchases start at Rs 10 and are stored in an insured vault."
+  },
+  {
+   "id": "gold-sell",
+   "text": "You can sell digital gold 48 hours after buying it. The money reaches your bank the next day."
+  },
+  {
+   "id": "gold-delivery",
+   "text": "Gold coins are delivered to your home for holdings of 1 gram or more. Making charges apply."
+  },
+  {
+   "id": "cashback-expiry",
+   "text": "Cashback expires 60 days after it is credited."
+  },
+  {
+   "id": "referral",
+   "text": "You earn Rs 100 when a friend you invite makes a first payment."
+  },
+  {
+   "id": "autopay-start",
+   "text": "To start AutoPay, open a bill, tap AutoPay and set a maximum amount."
+  },
+  {
+   "id": "autopay-stop",
+   "text": "To stop AutoPay, open Mandates and tap Cancel at least one day before the due date."
+  },
+  {
+   "id": "debited-failed",
+   "text": "If money was deducted but the payment failed, it is reversed within 3 working days."
+  },
+  {
+   "id": "wrong-person",
+   "text": "If you paid the wrong person, ask the receiver to return it. We cannot reverse a completed transfer."
+  },
+  {
+   "id": "support-hours",
+   "text": "Chat support is open all day. Phone support is open from 9 am to 9 pm."
+  },
+  {
+   "id": "language",
+   "text": "The app is available in Hindi, Tamil, Kannada, Bengali, Marathi and English."
+  },
+  {
+   "id": "settlement",
+   "text": "Shop owners receive the day's collections in their bank by 9 am the next morning."
+  },
+  {
+   "id": "merchant-fee",
+   "text": "Merchants pay 1.8% on credit card payments and nothing on UPI payments."
+  },
+  {
+   "id": "qr-replace",
+   "text": "Order a new QR sticker from the Business tab. It is free and arrives in 4 days."
+  },
+  {
+   "id": "abroad",
+   "text": "International payments work in the UAE, Singapore and Nepal once you turn on Global UPI."
+  },
+  {
+   "id": "emi-late",
+   "text": "A late EMI costs Rs 500 plus 2% interest a month on the overdue amount."
+  },
+  {
+   "id": "emi-prepay",
+   "text": "You can repay a loan early after 6 instalments without a penalty."
+  }
+ ],
+ "questions": [
+  {
+   "type": "exact",
+   "text": "What is error NP-101?",
+   "answer_id": "np-101"
+  },
+  {
+   "type": "exact",
+   "text": "NP-110 meaning",
+   "answer_id": "np-110"
+  },
+  {
+   "type": "exact",
+   "text": "I got NP-201 at a shop",
+   "answer_id": "np-201"
+  },
+  {
+   "type": "exact",
+   "text": "Why do I see NP-210?",
+   "answer_id": "np-210"
+  },
+  {
+   "type": "exact",
+   "text": "Global UPI countries",
+   "answer_id": "abroad"
+  },
+  {
+   "type": "exact",
+   "text": "AutoPay maximum amount",
+   "answer_id": "autopay-start"
+  },
+  {
+   "type": "exact",
+   "text": "PAN for KYC",
+   "answer_id": "kyc-docs"
+  },
+  {
+   "type": "exact",
+   "text": "QR sticker order",
+   "answer_id": "qr-replace"
+  },
+  {
+   "type": "exact",
+   "text": "monthly statement PDF",
+   "answer_id": "statement"
+  },
+  {
+   "type": "exact",
+   "text": "digital gold minimum purchase Rs 10",
+   "answer_id": "gold-buy"
+  },
+  {
+   "type": "paraphrase",
+   "text": "Someone took my phone, how do I secure my money?",
+   "answer_id": "phone-lost"
+  },
+  {
+   "type": "paraphrase",
+   "text": "Does my reward money run out?",
+   "answer_id": "cashback-expiry"
+  },
+  {
+   "type": "paraphrase",
+   "text": "I transferred cash to a stranger by mistake",
+   "answer_id": "wrong-person"
+  },
+  {
+   "type": "paraphrase",
+   "text": "Can I use the app while travelling overseas?",
+   "answer_id": "abroad"
+  },
+  {
+   "type": "paraphrase",
+   "text": "When do shopkeepers get paid?",
+   "answer_id": "settlement"
+  },
+  {
+   "type": "paraphrase",
+   "text": "What do I get for inviting people?",
+   "answer_id": "referral"
+  },
+  {
+   "type": "paraphrase",
+   "text": "Penalty for missing an instalment",
+   "answer_id": "emi-late"
+  },
+  {
+   "type": "paraphrase",
+   "text": "My balance went down but the order did not go through",
+   "answer_id": "debited-failed"
+  },
+  {
+   "type": "paraphrase",
+   "text": "Is there someone I can call at night?",
+   "answer_id": "support-hours"
+  },
+  {
+   "type": "paraphrase",
+   "text": "Document for filing returns with the income tax office",
+   "answer_id": "tax-certificate"
+  },
+  {
+   "type": "typo",
+   "text": "cashbck expiery",
+   "answer_id": "cashback-expiry"
+  },
+  {
+   "type": "typo",
+   "text": "how to unblok crad",
+   "answer_id": "card-unblock"
+  },
+  {
+   "type": "typo",
+   "text": "refnd to walet",
+   "answer_id": "refund-wallet"
+  },
+  {
+   "type": "typo",
+   "text": "chnage emial",
+   "answer_id": "email-change"
+  },
+  {
+   "type": "typo",
+   "text": "downlod statment",
+   "answer_id": "statement"
+  },
+  {
+   "type": "typo",
+   "text": "delivry of gold cions",
+   "answer_id": "gold-delivery"
+  },
+  {
+   "type": "typo",
+   "text": "cancle autpay mandat",
+   "answer_id": "autopay-stop"
+  },
+  {
+   "type": "typo",
+   "text": "kyc rejectd blured foto",
+   "answer_id": "kyc-rejected"
+  },
+  {
+   "type": "typo",
+   "text": "reopn closd acount",
+   "answer_id": "account-reopen"
+  },
+  {
+   "type": "typo",
+   "text": "merchnt fee credt card",
+   "answer_id": "merchant-fee"
+  },
+  {
+   "type": "lookalike",
+   "text": "UPI limit for a new customer",
+   "answer_id": "upi-limit-new"
+  },
+  {
+   "type": "lookalike",
+   "text": "UPI limit for a verified customer",
+   "answer_id": "upi-limit"
+  },
+  {
+   "type": "lookalike",
+   "text": "How long does a refund to a credit card take?",
+   "answer_id": "refund-card"
+  },
+  {
+   "type": "lookalike",
+   "text": "How long does a wallet refund take?",
+   "answer_id": "refund-wallet"
+  },
+  {
+   "type": "lookalike",
+   "text": "How do I block a card?",
+   "answer_id": "card-block"
+  },
+  {
+   "type": "lookalike",
+   "text": "How do I unblock a card?",
+   "answer_id": "card-unblock"
+  },
+  {
+   "type": "lookalike",
+   "text": "Start AutoPay on a bill",
+   "answer_id": "autopay-start"
+  },
+  {
+   "type": "lookalike",
+   "text": "Stop AutoPay before the due date",
+   "answer_id": "autopay-stop"
+  },
+  {
+   "type": "lookalike",
+   "text": "How soon can I sell gold after buying?",
+   "answer_id": "gold-sell"
+  },
+  {
+   "type": "lookalike",
+   "text": "Close my account",
+   "answer_id": "account-close"
+  }
+ ]
+}
