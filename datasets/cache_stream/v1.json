@@ -1,0 +1,725 @@
+{
+ "version": "v1",
+ "stream": [
+  {
+   "split": "dev",
+   "topic": 0,
+   "question": "How do I block my card?",
+   "answer": "topic 0 main"
+  },
+  {
+   "split": "dev",
+   "topic": 0,
+   "question": "How do I unblock my card?",
+   "answer": "topic 0 near_miss"
+  },
+  {
+   "split": "dev",
+   "topic": 0,
+   "question": "How can I block my card?",
+   "answer": "topic 0 main"
+  },
+  {
+   "split": "dev",
+   "topic": 0,
+   "question": "I want to block my card",
+   "answer": "topic 0 main"
+  },
+  {
+   "split": "dev",
+   "topic": 0,
+   "question": "How do I block my card?",
+   "answer": "topic 0 main"
+  },
+  {
+   "split": "test",
+   "topic": 1,
+   "question": "How do I start AutoPay?",
+   "answer": "topic 1 main"
+  },
+  {
+   "split": "test",
+   "topic": 1,
+   "question": "How do I stop AutoPay?",
+   "answer": "topic 1 near_miss"
+  },
+  {
+   "split": "test",
+   "topic": 1,
+   "question": "How can I start AutoPay?",
+   "answer": "topic 1 main"
+  },
+  {
+   "split": "test",
+   "topic": 1,
+   "question": "how do i start autopay",
+   "answer": "topic 1 main"
+  },
+  {
+   "split": "test",
+   "topic": 1,
+   "question": "How do I start AutoPay?",
+   "answer": "topic 1 main"
+  },
+  {
+   "split": "dev",
+   "topic": 2,
+   "question": "What is the UPI limit for 1 day?",
+   "answer": "topic 2 main"
+  },
+  {
+   "split": "dev",
+   "topic": 2,
+   "question": "What is the UPI limit for 7 days?",
+   "answer": "topic 2 near_miss"
+  },
+  {
+   "split": "dev",
+   "topic": 2,
+   "question": "What's the UPI limit for 1 day?",
+   "answer": "topic 2 main"
+  },
+  {
+   "split": "dev",
+   "topic": 2,
+   "question": "UPI limit for 1 day",
+   "answer": "topic 2 main"
+  },
+  {
+   "split": "dev",
+   "topic": 2,
+   "question": "What is the UPI limit for 1 day?",
+   "answer": "topic 2 main"
+  },
+  {
+   "split": "test",
+   "topic": 3,
+   "question": "How long does a credit card refund take?",
+   "answer": "topic 3 main"
+  },
+  {
+   "split": "test",
+   "topic": 3,
+   "question": "How long does a debit card refund take?",
+   "answer": "topic 3 near_miss"
+  },
+  {
+   "split": "test",
+   "topic": 3,
+   "question": "How long will a credit card refund take?",
+   "answer": "topic 3 main"
+  },
+  {
+   "split": "test",
+   "topic": 3,
+   "question": "credit card refund time",
+   "answer": "topic 3 main"
+  },
+  {
+   "split": "test",
+   "topic": 3,
+   "question": "How long does a credit card refund take?",
+   "answer": "topic 3 main"
+  },
+  {
+   "split": "dev",
+   "topic": 4,
+   "question": "How do I open a savings account?",
+   "answer": "topic 4 main"
+  },
+  {
+   "split": "dev",
+   "topic": 4,
+   "question": "How do I close a savings account?",
+   "answer": "topic 4 near_miss"
+  },
+  {
+   "split": "dev",
+   "topic": 4,
+   "question": "How can I open a savings account?",
+   "answer": "topic 4 main"
+  },
+  {
+   "split": "dev",
+   "topic": 4,
+   "question": "open a savings account",
+   "answer": "topic 4 main"
+  },
+  {
+   "split": "dev",
+   "topic": 4,
+   "question": "How do I open a savings account?",
+   "answer": "topic 4 main"
+  },
+  {
+   "split": "test",
+   "topic": 5,
+   "question": "How do I buy digital gold?",
+   "answer": "topic 5 main"
+  },
+  {
+   "split": "test",
+   "topic": 5,
+   "question": "How do I sell digital gold?",
+   "answer": "topic 5 near_miss"
+  },
+  {
+   "split": "test",
+   "topic": 5,
+   "question": "How can I buy digital gold?",
+   "answer": "topic 5 main"
+  },
+  {
+   "split": "test",
+   "topic": 5,
+   "question": "I want to buy digital gold",
+   "answer": "topic 5 main"
+  },
+  {
+   "split": "test",
+   "topic": 5,
+   "question": "How do I buy digital gold?",
+   "answer": "topic 5 main"
+  },
+  {
+   "split": "dev",
+   "topic": 6,
+   "question": "Can I travel with this pass?",
+   "answer": "topic 6 main"
+  },
+  {
+   "split": "dev",
+   "topic": 6,
+   "question": "Can I travel without this pass?",
+   "answer": "topic 6 near_miss"
+  },
+  {
+   "split": "dev",
+   "topic": 6,
+   "question": "Can I travel using this pass?",
+   "answer": "topic 6 main"
+  },
+  {
+   "split": "dev",
+   "topic": 6,
+   "question": "can i travel with this pass",
+   "answer": "topic 6 main"
+  },
+  {
+   "split": "dev",
+   "topic": 6,
+   "question": "Can I travel with this pass?",
+   "answer": "topic 6 main"
+  },
+  {
+   "split": "test",
+   "topic": 7,
+   "question": "What is the fee for 3 EMIs?",
+   "answer": "topic 7 main"
+  },
+  {
+   "split": "test",
+   "topic": 7,
+   "question": "What is the fee for 9 EMIs?",
+   "answer": "topic 7 near_miss"
+  },
+  {
+   "split": "test",
+   "topic": 7,
+   "question": "What's the fee for 3 EMIs?",
+   "answer": "topic 7 main"
+  },
+  {
+   "split": "test",
+   "topic": 7,
+   "question": "fee for 3 EMIs",
+   "answer": "topic 7 main"
+  },
+  {
+   "split": "test",
+   "topic": 7,
+   "question": "What is the fee for 3 EMIs?",
+   "answer": "topic 7 main"
+  },
+  {
+   "split": "dev",
+   "topic": 8,
+   "question": "How do I change my email address?",
+   "answer": "topic 8 main"
+  },
+  {
+   "split": "dev",
+   "topic": 8,
+   "question": "How do I change my home address?",
+   "answer": "topic 8 near_miss"
+  },
+  {
+   "split": "dev",
+   "topic": 8,
+   "question": "How can I change my email address?",
+   "answer": "topic 8 main"
+  },
+  {
+   "split": "dev",
+   "topic": 8,
+   "question": "change my email address",
+   "answer": "topic 8 main"
+  },
+  {
+   "split": "dev",
+   "topic": 8,
+   "question": "How do I change my email address?",
+   "answer": "topic 8 main"
+  },
+  {
+   "split": "test",
+   "topic": 9,
+   "question": "When does the Pune branch open?",
+   "answer": "topic 9 main"
+  },
+  {
+   "split": "test",
+   "topic": 9,
+   "question": "When does the Kochi branch open?",
+   "answer": "topic 9 near_miss"
+  },
+  {
+   "split": "test",
+   "topic": 9,
+   "question": "When does the Pune branch open today?",
+   "answer": "topic 9 main"
+  },
+  {
+   "split": "test",
+   "topic": 9,
+   "question": "Pune branch opening time",
+   "answer": "topic 9 main"
+  },
+  {
+   "split": "test",
+   "topic": 9,
+   "question": "When does the Pune branch open?",
+   "answer": "topic 9 main"
+  },
+  {
+   "split": "dev",
+   "topic": 10,
+   "question": "How do I add a nominee?",
+   "answer": "topic 10 main"
+  },
+  {
+   "split": "dev",
+   "topic": 10,
+   "question": "How do I remove a nominee?",
+   "answer": "topic 10 near_miss"
+  },
+  {
+   "split": "dev",
+   "topic": 10,
+   "question": "How can I add a nominee?",
+   "answer": "topic 10 main"
+  },
+  {
+   "split": "dev",
+   "topic": 10,
+   "question": "add a nominee",
+   "answer": "topic 10 main"
+  },
+  {
+   "split": "dev",
+   "topic": 10,
+   "question": "How do I add a nominee?",
+   "answer": "topic 10 main"
+  },
+  {
+   "split": "test",
+   "topic": 11,
+   "question": "Is there a charge for cash withdrawal?",
+   "answer": "topic 11 main"
+  },
+  {
+   "split": "test",
+   "topic": 11,
+   "question": "Is there a charge for cash deposit?",
+   "answer": "topic 11 near_miss"
+  },
+  {
+   "split": "test",
+   "topic": 11,
+   "question": "Is there any charge for cash withdrawal?",
+   "answer": "topic 11 main"
+  },
+  {
+   "split": "test",
+   "topic": 11,
+   "question": "cash withdrawal charge",
+   "answer": "topic 11 main"
+  },
+  {
+   "split": "test",
+   "topic": 11,
+   "question": "Is there a charge for cash withdrawal?",
+   "answer": "topic 11 main"
+  },
+  {
+   "split": "dev",
+   "topic": 12,
+   "question": "How do I enable international payments?",
+   "answer": "topic 12 main"
+  },
+  {
+   "split": "dev",
+   "topic": 12,
+   "question": "How do I disable international payments?",
+   "answer": "topic 12 near_miss"
+  },
+  {
+   "split": "dev",
+   "topic": 12,
+   "question": "How can I enable international payments?",
+   "answer": "topic 12 main"
+  },
+  {
+   "split": "dev",
+   "topic": 12,
+   "question": "enable international payments",
+   "answer": "topic 12 main"
+  },
+  {
+   "split": "dev",
+   "topic": 12,
+   "question": "How do I enable international payments?",
+   "answer": "topic 12 main"
+  },
+  {
+   "split": "test",
+   "topic": 13,
+   "question": "What documents are needed for a home loan?",
+   "answer": "topic 13 main"
+  },
+  {
+   "split": "test",
+   "topic": 13,
+   "question": "What documents are needed for a car loan?",
+   "answer": "topic 13 near_miss"
+  },
+  {
+   "split": "test",
+   "topic": 13,
+   "question": "Which documents are needed for a home loan?",
+   "answer": "topic 13 main"
+  },
+  {
+   "split": "test",
+   "topic": 13,
+   "question": "home loan documents needed",
+   "answer": "topic 13 main"
+  },
+  {
+   "split": "test",
+   "topic": 13,
+   "question": "What documents are needed for a home loan?",
+   "answer": "topic 13 main"
+  },
+  {
+   "split": "dev",
+   "topic": 14,
+   "question": "How do I increase my card limit?",
+   "answer": "topic 14 main"
+  },
+  {
+   "split": "dev",
+   "topic": 14,
+   "question": "How do I decrease my card limit?",
+   "answer": "topic 14 near_miss"
+  },
+  {
+   "split": "dev",
+   "topic": 14,
+   "question": "How can I increase my card limit?",
+   "answer": "topic 14 main"
+  },
+  {
+   "split": "dev",
+   "topic": 14,
+   "question": "increase my card limit",
+   "answer": "topic 14 main"
+  },
+  {
+   "split": "dev",
+   "topic": 14,
+   "question": "How do I increase my card limit?",
+   "answer": "topic 14 main"
+  },
+  {
+   "split": "test",
+   "topic": 15,
+   "question": "What is the interest rate for 12 months?",
+   "answer": "topic 15 main"
+  },
+  {
+   "split": "test",
+   "topic": 15,
+   "question": "What is the interest rate for 24 months?",
+   "answer": "topic 15 near_miss"
+  },
+  {
+   "split": "test",
+   "topic": 15,
+   "question": "What's the interest rate for 12 months?",
+   "answer": "topic 15 main"
+  },
+  {
+   "split": "test",
+   "topic": 15,
+   "question": "interest rate for 12 months",
+   "answer": "topic 15 main"
+  },
+  {
+   "split": "test",
+   "topic": 15,
+   "question": "What is the interest rate for 12 months?",
+   "answer": "topic 15 main"
+  },
+  {
+   "split": "dev",
+   "topic": 16,
+   "question": "How do I send money abroad?",
+   "answer": "topic 16 main"
+  },
+  {
+   "split": "dev",
+   "topic": 16,
+   "question": "How do I receive money abroad?",
+   "answer": "topic 16 near_miss"
+  },
+  {
+   "split": "dev",
+   "topic": 16,
+   "question": "How can I send money abroad?",
+   "answer": "topic 16 main"
+  },
+  {
+   "split": "dev",
+   "topic": 16,
+   "question": "send money abroad",
+   "answer": "topic 16 main"
+  },
+  {
+   "split": "dev",
+   "topic": 16,
+   "question": "How do I send money abroad?",
+   "answer": "topic 16 main"
+  },
+  {
+   "split": "test",
+   "topic": 17,
+   "question": "Can I cancel before the due date?",
+   "answer": "topic 17 main"
+  },
+  {
+   "split": "test",
+   "topic": 17,
+   "question": "Can I cancel after the due date?",
+   "answer": "topic 17 near_miss"
+  },
+  {
+   "split": "test",
+   "topic": 17,
+   "question": "Could I cancel before the due date?",
+   "answer": "topic 17 main"
+  },
+  {
+   "split": "test",
+   "topic": 17,
+   "question": "cancel before the due date",
+   "answer": "topic 17 main"
+  },
+  {
+   "split": "test",
+   "topic": 17,
+   "question": "Can I cancel before the due date?",
+   "answer": "topic 17 main"
+  },
+  {
+   "split": "dev",
+   "topic": 18,
+   "question": "Where is my tax certificate?",
+   "answer": "topic 18 main"
+  },
+  {
+   "split": "dev",
+   "topic": 18,
+   "question": "Where is my KYC certificate?",
+   "answer": "topic 18 near_miss"
+  },
+  {
+   "split": "dev",
+   "topic": 18,
+   "question": "Where can I find my tax certificate?",
+   "answer": "topic 18 main"
+  },
+  {
+   "split": "dev",
+   "topic": 18,
+   "question": "tax certificate",
+   "answer": "topic 18 main"
+  },
+  {
+   "split": "dev",
+   "topic": 18,
+   "question": "Where is my tax certificate?",
+   "answer": "topic 18 main"
+  },
+  {
+   "split": "test",
+   "topic": 19,
+   "question": "How do I reset my UPI PIN?",
+   "answer": "topic 19 main"
+  },
+  {
+   "split": "test",
+   "topic": 19,
+   "question": "How do I reset my app password?",
+   "answer": "topic 19 near_miss"
+  },
+  {
+   "split": "test",
+   "topic": 19,
+   "question": "How can I reset my UPI PIN?",
+   "answer": "topic 19 main"
+  },
+  {
+   "split": "test",
+   "topic": 19,
+   "question": "reset my UPI PIN",
+   "answer": "topic 19 main"
+  },
+  {
+   "split": "test",
+   "topic": 19,
+   "question": "How do I reset my UPI PIN?",
+   "answer": "topic 19 main"
+  },
+  {
+   "split": "dev",
+   "topic": 20,
+   "question": "Why was my KYC rejected?",
+   "answer": "topic 20 main"
+  },
+  {
+   "split": "dev",
+   "topic": 20,
+   "question": "Why was my loan rejected?",
+   "answer": "topic 20 near_miss"
+  },
+  {
+   "split": "dev",
+   "topic": 20,
+   "question": "Why did my KYC get rejected?",
+   "answer": "topic 20 main"
+  },
+  {
+   "split": "dev",
+   "topic": 20,
+   "question": "KYC rejected why",
+   "answer": "topic 20 main"
+  },
+  {
+   "split": "dev",
+   "topic": 20,
+   "question": "Why was my KYC rejected?",
+   "answer": "topic 20 main"
+  },
+  {
+   "split": "test",
+   "topic": 21,
+   "question": "How do I download a statement for 2025?",
+   "answer": "topic 21 main"
+  },
+  {
+   "split": "test",
+   "topic": 21,
+   "question": "How do I download a statement for 2024?",
+   "answer": "topic 21 near_miss"
+  },
+  {
+   "split": "test",
+   "topic": 21,
+   "question": "How can I download a statement for 2025?",
+   "answer": "topic 21 main"
+  },
+  {
+   "split": "test",
+   "topic": 21,
+   "question": "download statement for 2025",
+   "answer": "topic 21 main"
+  },
+  {
+   "split": "test",
+   "topic": 21,
+   "question": "How do I download a statement for 2025?",
+   "answer": "topic 21 main"
+  },
+  {
+   "split": "dev",
+   "topic": 22,
+   "question": "Does cashback expire?",
+   "answer": "topic 22 main"
+  },
+  {
+   "split": "dev",
+   "topic": 22,
+   "question": "Does my card expire?",
+   "answer": "topic 22 near_miss"
+  },
+  {
+   "split": "dev",
+   "topic": 22,
+   "question": "Does my cashback expire?",
+   "answer": "topic 22 main"
+  },
+  {
+   "split": "dev",
+   "topic": 22,
+   "question": "cashback expire",
+   "answer": "topic 22 main"
+  },
+  {
+   "split": "dev",
+   "topic": 22,
+   "question": "Does cashback expire?",
+   "answer": "topic 22 main"
+  },
+  {
+   "split": "test",
+   "topic": 23,
+   "question": "How do I report a wrong transfer?",
+   "answer": "topic 23 main"
+  },
+  {
+   "split": "test",
+   "topic": 23,
+   "question": "How do I report a lost card?",
+   "answer": "topic 23 near_miss"
+  },
+  {
+   "split": "test",
+   "topic": 23,
+   "question": "How can I report a wrong transfer?",
+   "answer": "topic 23 main"
+  },
+  {
+   "split": "test",
+   "topic": 23,
+   "question": "report wrong transfer",
+   "answer": "topic 23 main"
+  },
+  {
+   "split": "test",
+   "topic": 23,
+   "question": "How do I report a wrong transfer?",
+   "answer": "topic 23 main"
+  }
+ ]
+}

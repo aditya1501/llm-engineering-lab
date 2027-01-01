@@ -1,0 +1,59 @@
+{
+ "run": {
+  "embedder": "hashing",
+  "mode": "mock",
+  "commit": "18f49d5",
+  "python": "3.12.3",
+  "timestamp": "2027-01-01T18:50:02+00:00"
+ },
+ "results": [
+  {
+   "Cache": "off",
+   "Threshold": null,
+   "How it was set": "-",
+   "Model calls": "60/60",
+   "Calls saved": "0.0%",
+   "Wrong answers served": 0
+  },
+  {
+   "Cache": "exact",
+   "Threshold": null,
+   "How it was set": "-",
+   "Model calls": "47/60",
+   "Calls saved": "21.7%",
+   "Wrong answers served": 0
+  },
+  {
+   "Cache": "semantic",
+   "Threshold": 0.6,
+   "How it was set": "fixed, loose",
+   "Model calls": "15/60",
+   "Calls saved": "75.0%",
+   "Wrong answers served": 11
+  },
+  {
+   "Cache": "semantic",
+   "Threshold": 0.8,
+   "How it was set": "fixed, middle",
+   "Model calls": "26/60",
+   "Calls saved": "56.7%",
+   "Wrong answers served": 6
+  },
+  {
+   "Cache": "semantic",
+   "Threshold": 0.95,
+   "How it was set": "chosen on dev",
+   "Model calls": "47/60",
+   "Calls saved": "21.7%",
+   "Wrong answers served": 0
+  },
+  {
+   "Cache": "guarded",
+   "Threshold": 0.85,
+   "How it was set": "chosen on dev",
+   "Model calls": "38/60",
+   "Calls saved": "36.7%",
+   "Wrong answers served": 1
+  }
+ ]
+}
