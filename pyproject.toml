@@ -23,12 +23,13 @@ halludetect = "challenges/01-hallucination-detection/implementation/halludetect"
 codeeval = "challenges/02-llm-evaluation/implementation/codeeval"
 ragsearch = "challenges/03-rag-retrieval/implementation/ragsearch"
 chunking = "challenges/04-chunking-strategies/implementation/chunking"
+injection = "challenges/05-prompt-injection/implementation/injection"
 multiagent = "challenges/10-multi-agent/implementation/multiagent"
 
 [tool.setuptools]
 packages = [
     "llm_lab", "llm_lab.providers", "halludetect", "halludetect.detectors",
-    "codeeval", "ragsearch", "chunking", "multiagent",
+    "codeeval", "ragsearch", "chunking", "injection", "multiagent",
 ]
 
 [tool.pytest.ini_options]
@@ -39,6 +40,7 @@ pythonpath = [
     "challenges/02-llm-evaluation/implementation",
     "challenges/03-rag-retrieval/implementation",
     "challenges/04-chunking-strategies/implementation",
+    "challenges/05-prompt-injection/implementation",
     "challenges/10-multi-agent/implementation",
 ]
 addopts = "-q"
@@ -52,4 +54,4 @@ select = ["E", "F", "I", "B", "UP"]
 ignore = ["E501", "B905"]  # long strings in the hand-written dataset; formatting is not the point here
 
 [tool.ruff.lint.isort]
-known-first-party = ["llm_lab", "halludetect", "codeeval", "ragsearch", "chunking", "multiagent"]
+known-first-party = ["llm_lab", "halludetect", "codeeval", "ragsearch", "chunking", "injection", "multiagent"]
