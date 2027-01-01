@@ -12,18 +12,18 @@ Each challenge takes one problem that shows up when you ship LLM features (hallu
 |---|---|---|---|
 | 01 | [Hallucination detection](challenges/01-hallucination-detection/) | ✅ Ready | Which detection method catches unsupported claims, and at what cost? |
 | 02 | [LLM response evaluation](challenges/02-llm-evaluation/) | ✅ Ready | Which way of ranking AI-written code can you trust? |
-| 03 | [RAG retrieval](challenges/03-rag-retrieval/) | Planned | Does hybrid search or re-ranking actually improve answers? |
-| 04 | [Chunking strategies](challenges/04-chunking-strategies/) | Planned | Fixed, recursive or semantic chunks: what changes recall? |
-| 05 | [Prompt injection defense](challenges/05-prompt-injection/) | Planned | Which defenses hold up against a red-team set? |
-| 06 | [Semantic caching](challenges/06-semantic-caching/) | Planned | How much cost can a Redis semantic cache save, and when does it return wrong answers? |
-| 07 | [Rate limiting](challenges/07-rate-limiting/) | Planned | Token-bucket vs. sliding-window limits for LLM APIs |
-| 08 | [Cost optimization](challenges/08-cost-optimization/) | Planned | Model routing, prompt compression and caching vs. quality |
-| 09 | [Streaming](challenges/09-streaming/) | Planned | SSE streaming with FastAPI, backpressure and cancellation |
+| 03 | [RAG retrieval](challenges/03-rag-retrieval/) | ✅ Ready | Does hybrid search or re-ranking find better passages? |
+| 04 | [Chunking strategies](challenges/04-chunking-strategies/) | ✅ Ready | Fixed, recursive or semantic chunks: what changes recall? |
+| 05 | [Prompt injection defense](challenges/05-prompt-injection/) | ✅ Ready | Which defenses hold up against a red-team set? |
+| 06 | [Semantic caching](challenges/06-semantic-caching/) | ✅ Ready | How much cost can a Redis semantic cache save, and when does it return wrong answers? |
+| 07 | [Rate limiting](challenges/07-rate-limiting/) | ✅ Ready | Token-bucket vs. sliding-window limits for LLM APIs |
+| 08 | [Cost optimization](challenges/08-cost-optimization/) | ✅ Ready | Which savings cost you correct answers? |
+| 09 | [Streaming](challenges/09-streaming/) | ✅ Ready | What happens when the reader is slow, or gone? |
 | 10 | [Multi-agent orchestration](challenges/10-multi-agent/) | ✅ Ready | When do multiple agents beat one? |
-| 11 | [Fault tolerance](challenges/11-fault-tolerance/) | Planned | Retries, timeouts, circuit breakers and provider fallback |
-| 12 | [Observability](challenges/12-observability/) | Planned | Tracing, token accounting and quality monitoring |
+| 11 | [Fault tolerance](challenges/11-fault-tolerance/) | ✅ Ready | Which protection helps with which failure? |
+| 12 | [Observability](challenges/12-observability/) | ✅ Ready | Which monitoring notices answers that are fast, cheap and wrong? |
 
-Challenges are built one at a time. Each one gets reviewed before the next one starts.
+All twelve run offline. Live runs against real models are the next step, and none has been recorded yet.
 
 ## Quick start
 
@@ -34,9 +34,8 @@ python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 
 pytest                                   # all tests, fully offline
-make bench-01                            # re-run the Challenge 01 mock benchmark
-make bench-02                            # re-run the Challenge 02 mock benchmark
-make bench-10                            # re-run the Challenge 10 mock benchmark
+make bench-01                            # re-run one mock benchmark (01 to 12)
+make bench-all                           # re-run all of them
 ```
 
 Live run (optional, costs money):
@@ -60,13 +59,14 @@ llm-engineering-lab/
 │   │   ├── results/           # generated results (never hand-edited)
 │   │   ├── tests/
 │   │   └── Dockerfile
-│   └── 02-.../ ... 12-.../    # same layout once built
+│   └── 02-.../ ... 12-.../    # same layout
 ├── datasets/                  # benchmark datasets (JSONL), versioned
 ├── benchmarks/                # cross-challenge results index
 ├── shared/llm_lab/            # provider abstractions, text utils, metrics
 ├── docs/                      # architecture and contributor docs
 ├── scripts/                   # repo tooling (result comparison, etc.)
-└── tests/                     # tests for shared code
+├── tests/                     # tests for shared code
+└── docker-compose.yml         # optional Redis and PostgreSQL for the tests
 ```
 
 ## Architecture
@@ -98,7 +98,7 @@ Design decisions, in short (details in [docs/architecture.md](docs/architecture.
 - **Mocks are first-class.** Every challenge ships a deterministic mock responder that reads the same prompts a real model gets and answers in the same format. Tests and CI never touch the network.
 - **Record/replay for live runs.** `ReplayLLMProvider` records live responses to a JSONL cassette so a paid run can be replayed offline, byte for byte.
 - **Results are artifacts, not prose.** Benchmarks write JSON and Markdown into `results/`. CI re-runs the mock benchmark and fails if the committed numbers drift from what the code produces.
-- **Infrastructure only when a challenge needs it.** PostgreSQL, Redis and Docker Compose come in with the challenges that use them (Redis in 06 for caching and 07 for rate limiting, Postgres in 12 for traces). Challenge 01 needs neither, so it doesn't pull them in.
+- **Infrastructure only when a challenge needs it.** Everything runs without a server. Redis (06, 07) and PostgreSQL (12) are optional, started with `make services`, and tested against real servers in CI.
 
 ## Contributing
 

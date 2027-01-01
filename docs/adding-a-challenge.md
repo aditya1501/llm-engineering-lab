@@ -17,7 +17,7 @@ NN-name/
 3. Register the package in the root `pyproject.toml` (`[tool.setuptools.package-dir]`, `packages`, and the pytest `pythonpath`).
 4. Write a mock responder so the benchmark runs offline.
 5. Split the dataset into dev and test. Tune on dev.
-6. Add the benchmark to CI and commit `results/`.
+6. Write the runner with `llm_lab.bench.main` and commit `results/`. CI finds every challenge by itself.
 7. Add the challenge to the table in the main README.
 
 Checklist for the README:

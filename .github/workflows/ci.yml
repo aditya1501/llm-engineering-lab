@@ -7,6 +7,22 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    services:
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+        options: --health-cmd "redis-cli ping" --health-interval 2s --health-retries 15
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: lab
+          POSTGRES_PASSWORD: lab
+          POSTGRES_DB: lab
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U lab" --health-interval 2s --health-retries 15
+    env:
+      REDIS_URL: redis://localhost:6379/0
+      POSTGRES_URL: postgresql://lab:lab@localhost:5432/lab
     strategy:
       matrix:
         python-version: ["3.10", "3.12"]
@@ -18,11 +34,15 @@ jobs:
       - run: pip install -e ".[dev]"
       - run: ruff check .
       - run: pytest
-      - name: Mock benchmark is reproducible
+      - name: Mock benchmarks are reproducible
         run: |
-          python challenges/01-hallucination-detection/experiments/run_benchmark.py --out /tmp/bench
-          python scripts/compare_results.py challenges/01-hallucination-detection/results/mock-run.json /tmp/bench/mock-run.json
-          python challenges/02-llm-evaluation/experiments/run_benchmark.py --out /tmp/bench02
-          python scripts/compare_results.py challenges/02-llm-evaluation/results/mock-run.json /tmp/bench02/mock-run.json
-          python challenges/10-multi-agent/experiments/run_benchmark.py --out /tmp/bench10
-          python scripts/compare_results.py challenges/10-multi-agent/results/mock-run.json /tmp/bench10/mock-run.json
+          for dir in challenges/*/; do
+            name=$(basename "$dir")
+            echo "== $name"
+            python "$dir/experiments/run_benchmark.py" --out "/tmp/bench/$name" > /dev/null
+            python scripts/compare_results.py "$dir/results/mock-run.json" "/tmp/bench/$name/mock-run.json"
+          done
+      - name: Datasets match their build scripts
+        run: |
+          for script in challenges/*/experiments/build_dataset.py; do python "$script"; done
+          git diff --exit-code -- datasets
